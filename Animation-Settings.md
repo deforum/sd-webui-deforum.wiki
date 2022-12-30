@@ -14,7 +14,7 @@
 * **border** controls handling method of pixels to be generated when the image is smaller than the frame. “Wrap” pulls pixels from the opposite edge of the image, while “Replicate” repeats the edge of the pixels, and extends them. Animations with quick motion may yield “lines” where this border function was attempting to populate pixels into the empty space created.
 
 ### Motion Parameters
-* **angle** is a 2D _(only)_ operator to rotate the canvas clockwise/ anticlockwise in degrees per frame.
+* **angle** is a 2D _(only)_ operator to rotate the canvas clockwise/ anticlockwise in degrees per frame. _For Static/No angle changes at all please set ```angle=1.0```_
 * **zoom** is a 2D _(only)_ operator  that scales the canvas size, multiplicatively. _For Static/No zoom at all please set ```zoom=1.0```_
 * **translation_x** is a 2D & 3D operator to move the canvas left/right in pixels per frame.
 * **translation_y** is a 2D & 3D operator to move the canvas up/down in pixels per frame.
