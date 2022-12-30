@@ -9,8 +9,9 @@
 
 ### Animation Parameters
 ![6](https://user-images.githubusercontent.com/121192995/210114883-2ab27494-3bfd-4678-83fa-7b3cfb8e32f1.png)
-* animation_mode
-* max_frames
-* border
+* **animation_mode** selects the type of animation (see above)
+* **max_frames** Specifies the number of images to generate in total for 2D and 3D modes _only_
+* **border** controls handling method of pixels to be generated when the image is smaller than the frame. “Wrap” pulls pixels from the opposite edge of the image, while “Replicate” repeats the edge of the pixels, and extends them. Animations with quick motion may yield “lines” where this border function was attempting to populate pixels into the empty space created.
+
 
 
