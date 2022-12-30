@@ -9,9 +9,23 @@
 
 ### Animation Parameters
 ![6](https://user-images.githubusercontent.com/121192995/210114883-2ab27494-3bfd-4678-83fa-7b3cfb8e32f1.png)
-* **animation_mode** selects the type of animation (see above)
-* **max_frames** Specifies the number of images to generate in total for 2D and 3D modes _only_
+* **animation_mode** selects the type of animation (see above).
+* **max_frames** Specifies the number of images to generate in total for 2D and 3D modes _only_.
 * **border** controls handling method of pixels to be generated when the image is smaller than the frame. “Wrap” pulls pixels from the opposite edge of the image, while “Replicate” repeats the edge of the pixels, and extends them. Animations with quick motion may yield “lines” where this border function was attempting to populate pixels into the empty space created.
 
-
-
+### Motion Parameters
+* **angle** is a 2D _(only)_ operator to rotate the canvas clockwise/ anticlockwise in degrees per frame.
+* **zoom** is a 2D _(only)_ operator  that scales the canvas size, multiplicatively. _For Static/No zoom at all please set ```zoom=1.0```_
+* **translation_x** is a 2D & 3D operator to move canvas left/right in pixels per frame.
+* **translation_y** is a 2D & 3D operator to move canvas up/down in pixels per frame.
+* **translation_z** is a 3D _(only)_ operator to move canvas towards/away from view [speed set by FOV]
+* **rotation_x**
+* **rotation_y**
+* **rotation_z**
+* **flip_2D_perspective**
+* **perspective_flip_theta**
+* **perspective_flip_phi**
+* **perspective_flip_gamma**
+* **perspective_flip_fv**
+* **noise_schedule**
+* **strength_schedule**
