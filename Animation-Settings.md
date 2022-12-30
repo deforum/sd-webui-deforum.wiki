@@ -16,16 +16,17 @@
 ### Motion Parameters
 * **angle** is a 2D _(only)_ operator to rotate the canvas clockwise/ anticlockwise in degrees per frame.
 * **zoom** is a 2D _(only)_ operator  that scales the canvas size, multiplicatively. _For Static/No zoom at all please set ```zoom=1.0```_
-* **translation_x** is a 2D & 3D operator to move canvas left/right in pixels per frame.
-* **translation_y** is a 2D & 3D operator to move canvas up/down in pixels per frame.
-* **translation_z** is a 3D _(only)_ operator to move canvas towards/away from view [speed set by FOV]
-* **rotation_x**
-* **rotation_y**
-* **rotation_z**
-* **flip_2D_perspective**
-* **perspective_flip_theta**
-* **perspective_flip_phi**
-* **perspective_flip_gamma**
-* **perspective_flip_fv**
-* **noise_schedule**
-* **strength_schedule**
+* **translation_x** is a 2D & 3D operator to move the canvas left/right in pixels per frame.
+* **translation_y** is a 2D & 3D operator to move the canvas up/down in pixels per frame.
+* **translation_z** is a 3D _(only)_ operator to move the canvas towards/away from view. _[speed is based on ```fov```]_
+* **rotation_x** is a 3D _(only)_ operator to tilt the canvas up/down in degrees per frame.
+* **rotation_y** is a 3D _(only)_ operator to pan the canvas left/right in degrees per frame.
+* **rotation_z** is a 3D _(only)_ operator to roll the canvas clockwise/ anticlockwise.
+* **flip_2D_perspective** when set to True, will enable 2D mode functions to simulate “faux” 3D movement.
+* **perspective_flip_theta** is used only when ```flip_2D_perspective``` is enabled, and controls the "roll" effect angle.
+* **perspective_flip_phi** is used only when ```flip_2D_perspective``` is enabled, and controls the “tilt” effect angle
+* **perspective_flip_gamma** is used only when ```flip_2D_perspective``` is enabled, and controls the “pan” effect angle
+* **perspective_flip_fv** is used only when ```flip_2D_perspective``` is enabled, and controls the 2D vanishing point of perspective. _Recommended range: 30-160_
+* **noise_schedule** is a global operator to control the amount of to add per frame for diffusion diversity.
+* **strength_schedule** is a global operator that controls how much the presence of the previous frame influences the next frame. Also controls the actual steps per image using the following formula: _[steps - (strength_schedule * steps)]_
+
