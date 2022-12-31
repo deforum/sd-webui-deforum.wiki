@@ -27,23 +27,30 @@
 * **perspective_flip_phi** is used only when ```flip_2D_perspective``` is enabled, and controls the “tilt” effect angle.
 * **perspective_flip_gamma** is used only when ```flip_2D_perspective``` is enabled, and controls the “pan” effect angle.
 * **perspective_flip_fv** is used only when ```flip_2D_perspective``` is enabled, and controls the 2D vanishing point of perspective. _Recommended range: 30-160_
+
 ### General Parameters
 * **noise_schedule** is a global operator to control the amount of to add per frame for diffusion diversity.
 * **strength_schedule** is a global operator that controls how much the presence of the previous frame influences the next frame. Also controls the actual steps per image using the following formula: _[steps - (strength_schedule * steps)]_
 * **contrast_schedule** is a global operator that adjusts the overall contrast per frame. _[default neutral at 1.0]_
 * **cfg_scale_schedule** is a global operator that controls the Guidance Scale (CFG/ classifier free guidance) for each keyframe. Lower values give SD more space for imagination, while with higher values it will more strictly follow the prompt. Too low of a value and your output won't look like the prompt at all, and too high of a value will look saturated and bizarre. _Recommended range: 7-12.5_
 * **seed_schedule** is used only when ```seed_behavior=schedule```, and it sets the seed for each keyframe. Last value will persist until there is a change, unlike most or all other numeric-based schedules. More info coming soon™. 
+
 ### 3D FOV (Field Of View) Parameters
 * **fov_schedule**
 * **near_schedule**
 * **far_schedule**
+
 ### Anti-Blur Parameters
 * **kernel_schedule**
 * **sigma_schedule**
 * **amount_schedule**
 * **threshold_schedule**
+
 ### Coherence Parameters
-* **reroll_blank_frames**
+* **reroll_blank_frames** controls what happens if/ when deforum encounters a blank or black output image during generation of the animation.<br/>
+```reroll``` will try to generate a new image instead of the broken one. <br/>
+```interrupt``` will stop the generation mid-run if it encounters a broken frame. <br/>
+```ignore``` will ignore the broken frame and continue the run like nothing happened. <br/>
 * **histogram_matching**
 * **color_coherence**
 * **diffusion_cadence**
