@@ -27,6 +27,7 @@
 * **perspective_flip_phi** is used only when ```flip_2D_perspective``` is enabled, and controls the “tilt” effect angle.
 * **perspective_flip_gamma** is used only when ```flip_2D_perspective``` is enabled, and controls the “pan” effect angle.
 * **perspective_flip_fv** is used only when ```flip_2D_perspective``` is enabled, and controls the 2D vanishing point of perspective. _Recommended range: 30-160_
+### General Parameters
 * **noise_schedule** is a global operator to control the amount of to add per frame for diffusion diversity.
 * **strength_schedule** is a global operator that controls how much the presence of the previous frame influences the next frame. Also controls the actual steps per image using the following formula: _[steps - (strength_schedule * steps)]_
 
