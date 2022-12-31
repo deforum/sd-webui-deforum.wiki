@@ -1,4 +1,4 @@
-### Animation modes
+### Animation Modes
 ![AnimationModes](https://user-images.githubusercontent.com/121192995/210114427-dd773009-1fa1-4056-903f-4c1adafd35cc.png)
 
 * **2D:** <br/>This mode will attempt to string the images produced in a sequence of coherent outputs. The number of output images to be created is defined by ```max_frames```.<br/> The motion operators that control 2D mode are as follows: ```border, angle, zoom, translation_x, translation_y, noise_schedule, contrast_schedule, color_coherence, diffusion_cadence, save_depth_maps```.<br />
