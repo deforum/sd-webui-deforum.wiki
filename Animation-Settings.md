@@ -42,5 +42,10 @@
 * **sigma_schedule**
 * **amount_schedule**
 * **threshold_schedule**
+### Coherence Parameters
+* **reroll_blank_frames**
+* **histogram_matching**
+* **color_coherence**
+* **diffusion_cadence**
 
 
