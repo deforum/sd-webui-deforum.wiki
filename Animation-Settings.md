@@ -37,3 +37,10 @@
 * **fov_schedule**
 * **near_schedule**
 * **far_schedule**
+### Anti-Blur Parameters
+* **kernel_schedule**
+* **sigma_schedule**
+* **amount_schedule**
+* **threshold_schedule**
+
+
