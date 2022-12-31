@@ -32,7 +32,7 @@
 * **strength_schedule** is a global operator that controls how much the presence of the previous frame influences the next frame. Also controls the actual steps per image using the following formula: _[steps - (strength_schedule * steps)]_
 * **contrast_schedule** is a global operator that adjusts the overall contrast per frame. _[default neutral at 1.0]_
 * **cfg_scale_schedule** is a global operator that controls the Guidance Scale (CFG/ classifier free guidance) for each keyframe. Lower values give SD more space for imagination, while with higher values it will more strictly follow the prompt. Too low of a value and your output won't look like the prompt at all, and too high of a value will look saturated and bizarre. _Recommended range: 7-12.5_
-* **seed_schedule** is used only when ```seed_behavior=schedule```, and it sets the seed for each keyframe. Last value will persist until there is a change, unlike most or all other numeric-based schedules. More on this coming soon. 
+* **seed_schedule** is used only when ```seed_behavior=schedule```, and it sets the seed for each keyframe. Last value will persist until there is a change, unlike most or all other numeric-based schedules. More info coming soon™. 
 ### 3D FOV (Field Of View) Parameters
 * **fov_schedule**
 * **near_schedule**
