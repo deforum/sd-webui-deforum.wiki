@@ -1,4 +1,4 @@
-### Music Syncing - Why?
+### Music Sync - Why?
 Animations are great, and animations with embedded background music are better. <br/>
 However, in order to take an animation to the next level, syncing the background music to various deforum parameters is recommended. <br/> 
 
