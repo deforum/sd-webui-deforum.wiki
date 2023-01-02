@@ -56,11 +56,13 @@
 
 ### Noise Parameters
 * **noise_schedule** is a global operator to control the amount of to add per frame for diffusion diversity.
-* **noise_type**
-* **perlin_w**
-* **perlin_h**
-* **perlin_octaves**
-* **perlin_persistence**
+* **noise_type** is a global operator to control the type of noise that is applied to the images during the run. <br/>
+**Perlin noise** is a more natural looking noise. It is heterogeneous and less sharp than uniform noise, this way it is more likely that new details will appear in a more coherent way. It's the new default settings. <br/>
+**Uniform** is the old type of noise that is, well, uniform. Controlled solely by ```noise_schedule```.
+* **perlin_w** is used only when ```noise_type=Perlin```, and it controls the width of the Perlin sample. Lower values will make larger noise regions. Think of it as inverse brush stroke width. The greater this setting, the smaller details it will affect.
+* **perlin_h** is used only when ```noise_type=Perlin```, and it controls the height of the Perlin sample. Lower values will make larger noise regions. Think of it as inverse brush stroke width. The greater this setting, the smaller details it will affect.
+* **perlin_octaves** is used only when ```noise_type=Perlin```, and it control the number of Perlin noise octaves, that is the count of P-noise iterations. Higher values will make the noise more soft and smoke-like, whereas lower values will make it look more organic and spotty. It is limited by 8 octaves as the resulting gain will run out of bounds.
+* **perlin_persistence** is used only when ```noise_type=Perlin```, and it controls how much of noise from each octave is added on each iteration. Higher values will make it more straighter and sharper, while lover values will make it rounder and smoother. It is limited by 1.0 as the resulting gain fill the frame completely with noise.
 
 ### 3D Depth Warping Parameters
 * **use_depth_warping**
