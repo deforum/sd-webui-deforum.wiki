@@ -1,0 +1,1 @@
+This page will contain info on the correct prompts structure for Deforum. 
