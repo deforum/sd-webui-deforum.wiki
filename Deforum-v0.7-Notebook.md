@@ -79,7 +79,7 @@ Then navigate to the `stable-diffusion` folder and run either the `Deforum_Stabl
 python Deforum_Stable_Diffusion.py
 ```
 ### Running in the cloud - Google Colab (RECOMMENDED)
-Just open [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb), press connect in the upper right corner, and enjoy!
+Just open the [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb), press connect in the upper right corner, and enjoy!
 
 ## Resetting the environment/ starting over
 If you need to start over from scratch, you can delete the `stable-diffusion` folder and remove the `dsd` conda environment with the following set of commands:
