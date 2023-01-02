@@ -1,6 +1,8 @@
 This page will contain info on running and special features of the [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb).
 
 ## Before you start
+**\*\* If you're not intrested in running deforum \*locally\* on your computer, please jump straight to [here.](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Deforum-v0.7-Notebook#running-in-the-cloud---google-colab-recommended)\*\*** <br>
+
 Before you start installing and using Deforum Stable Diffusion, there are a few things you need to do:
 
 1. Install [ffmpeg](https://ffmpeg.org/download.html). FFmpeg is a free software project that produces libraries and programs for handling multimedia data. You will need it to process audio and video files. Follow the instructions on the website to download and install FFmpeg on your system (https://trac.ffmpeg.org/wiki/CompilationGuide). Once it is installed, make sure it is in your PATH by running `ffmpeg -h` in your terminal. If you don't get an error message, you're good to go.
