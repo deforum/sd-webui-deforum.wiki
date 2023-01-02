@@ -16,5 +16,11 @@ _**Note that clicking on the youtube previews below will open a youtube link. GI
 ### Cadence
 [![Cadence](https://user-images.githubusercontent.com/121192995/210272214-f5352c42-9699-4f1f-bfd1-28f28f9cf995.jpg)](https://www.youtube.com/watch?v=R-LXIufuGmk "Cadence")
 
+### perspective_flip_theta
+[![perspective_flip_theta](https://user-images.githubusercontent.com/121192995/210272314-534872f9-72e0-4658-998b-09c0d0019029.jpg)](https://www.youtube.com/watch?v=mYrIRYRHe1I "perspective_flip_theta")
+
+### perspective_flip_gamma
+[![perspective_flip_gamma](https://user-images.githubusercontent.com/121192995/210272405-e94fedd3-0808-4677-91a5-5858c6a754cd.jpg)](https://www.youtube.com/watch?v=DKr-yYa-osY "perspective_flip_gamma")
+
 
 
