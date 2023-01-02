@@ -56,7 +56,7 @@
 
 ### Noise Parameters
 * **noise_schedule** is a global operator to control the amount of to add per frame for diffusion diversity.
-* **noise_type** is a global operator to control the type of noise that is applied to the images during the run. It has two available  <br/>
+* **noise_type** is a global operator to control the type of noise that is applied to the images during the run. Allowed values: ```perlin``` and ```uniform```.  <br/>
 **Perlin** is a more natural looking noise. It is heterogeneous and less sharp than uniform noise, this way it is more likely that new details will appear in a more coherent way. It's the new default settings. <br/>
 **Uniform** is the old type of noise that is, well, uniform. Controlled solely by ```noise_schedule```.
 * **perlin_w** is used only when ```noise_type=perlin```, and it controls the width of the Perlin sample. Lower values will make larger noise regions. Think of it as inverse brush stroke width. The greater this setting, the smaller details it will affect.
@@ -65,7 +65,7 @@
 * **perlin_persistence** is used only when ```noise_type=perlin```, and it controls how much of noise from each octave is added on each iteration. Higher values will make it more straighter and sharper, while lover values will make it rounder and smoother. It is limited by 1.0 as the resulting gain fill the frame completely with noise.
 
 ### 3D Depth Warping Parameters
-* **use_depth_warping** is used only in 3D mode. It should be enabled always as without it 3D mode isn't 3D mode. It actually tells Deforum to warp the image dynaimcally using its 3D sub-models ([MiDaS](https://github.com/isl-org/MiDaS) and [AdaBins](https://github.com/shariqfarooq123/AdaBins))
+* **use_depth_warping** is used only in 3D mode. It should be enabled always as without it 3D mode isn't 3D mode. It actually tells Deforum to warp the image dynaimcally using its 3D sub-models ([MiDaS](https://github.com/isl-org/MiDaS) and [AdaBins](https://github.com/shariqfarooq123/AdaBins)).
 * **midas_weight** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets a midpoint at which a depthmap is to be drawn. _Range: -1 to +1._ 
 * **padding_mode** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it instructs the handling of pixels outside the field of view as they come into the scene. 
 Allowed values: ```border```, ```reflection``` and ```zeros```
