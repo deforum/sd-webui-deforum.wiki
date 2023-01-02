@@ -1,4 +1,4 @@
-_**Note that clicking on the youtube previews below will open a youtube link. GIFs coming soon.**_
+_**Note that clicking on the youtube previews below will open a youtube link. GIFs coming soon™.**_
 
 
 ### rotation_3d_z
