@@ -1,4 +1,4 @@
-This page will contain info on running and special features of the [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb).
+This page contains info on running and special features of the [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb).
 
 ## Before you start
 **\*\* If you're \*NOT\* intrested in running deforum \*locally\* on your computer, please jump straight to [Running in the cloud - Google Colab](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Deforum-v0.7-Notebook#running-in-the-cloud---google-colab-recommended) \*\*** <br>
