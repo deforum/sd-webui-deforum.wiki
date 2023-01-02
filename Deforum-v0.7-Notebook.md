@@ -46,7 +46,7 @@ python Deforum_Stable_Diffusion.py
 ```
 ## Running the notebook
 There are five ways to run Deforum Stable Diffusion notebook: locally with the `.py` file, locally with Jupyter, locally through Colab local-runtime, on Google colab servers, or using any of the available cloud-GPU services like runpod.ai or vast.ai. More info on 3rd party cloud based GPUs coming in the future. 
-### Running locally using colab Local-Runtime (RECOMMENDED)
+### Running locally using colab local-runtime (RECOMMENDED)
 First, open the [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb) using your prefered google account, then press the 
 ![image](https://user-images.githubusercontent.com/121192995/210266171-5100da40-ffdf-4103-a9b9-a6d2b74e5984.png) button. This will create a copy of the notebook in your GDrive. Bookmark the link to your own copy of the notebook, because you will need it :). <br>
 Now open your anaconda prompt (windows) or terminal (linux) and enter:
