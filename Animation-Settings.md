@@ -68,15 +68,9 @@
 * **use_depth_warping** is used only in 3D mode. It should be enabled always as without it 3D mode isn't 3D mode. It actually tells Deforum to warp the image dynaimcally using its 3D sub-models ([MiDaS](https://github.com/isl-org/MiDaS) and [AdaBins](https://github.com/shariqfarooq123/AdaBins))
 * **midas_weight** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets a midpoint at which a depthmap is to be drawn. _Range: -1 to +1._ 
 * **padding_mode** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it instructs the handling of pixels outside the field of view as they come into the scene. 
-Allowed values: 
-1. border
-1. reflection
-1. zeros
+Allowed values: ```border```, ```reflection``` and ```zeros```
 * **sampling_mode** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets the sampling mode. 
-Allowed values: 
-1. bicubic
-1. bilinear
-1. nearest
+Allowed values: ```bicubic```, ```bilinear``` and ```nearest```. <br/>
 * **save_depth_maps** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets whether or not to save a greyscale depth-map of each image in addition to the regular output image. 
 
 
