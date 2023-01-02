@@ -59,7 +59,7 @@ In your local copy of the deforum notebook browser tab click the arrow next to t
 Paste the second URL you got from the latest command (the one that starts with localhost) to the URL field and press connect: <br><br>
 ![image](https://user-images.githubusercontent.com/121192995/210267309-e843a676-894f-4846-85b1-377c1e223739.png) <br><br>
 If it succseefully connected you will see a 'connected' status with a green circle. <br>
-Now make sure to remove the ```/``` from the ```model_path``` and ```output_path``` in the Model and Output Paths code cells and uncheck mount_google_drive: <br>
+Now make sure to remove the ```/``` from the ```models_path``` and ```output_path``` in the Model and Output Paths code cells and uncheck mount_google_drive: <br>
 ![image](https://user-images.githubusercontent.com/121192995/210267491-bb69c1b5-c49f-4578-ba22-88ef25c5e151.png) <br>
 At that point you can just continue and run all the cells one by one, until you get your magical deforum animation output 💯 
 
