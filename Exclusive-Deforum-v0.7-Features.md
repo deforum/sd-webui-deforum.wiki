@@ -1,1 +1,0 @@
-This page will contain info on features that are only available on the [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb).
