@@ -6,3 +6,7 @@ _**Note that clicking on the youtube previews below will open a youtube link. GI
 
 ### rotation_3d_y
 [![rotation_3d_y](https://user-images.githubusercontent.com/121192995/210271744-b5f403eb-5ecf-4c50-8f7b-4a944e478c96.png)](https://www.youtube.com/watch?v=nuwevWrYKDk "rotation_3d_y")
+
+### rotation_3d_x
+[![rotation_3d_x](https://user-images.githubusercontent.com/121192995/210271968-7cd9b1f8-1b0c-492e-ac5a-aec09a8bc18a.png)](https://www.youtube.com/watch?v=pQaF1mSB4s4 "rotation_3d_x")
+
