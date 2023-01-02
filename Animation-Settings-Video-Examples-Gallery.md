@@ -25,6 +25,6 @@ _**Note that clicking on the youtube previews below will open a youtube link. GI
 ### perspective_flip_phi
 [![perspective_flip_phi](https://user-images.githubusercontent.com/121192995/210272521-5ffc1c54-354d-4616-8db4-75bb1746c30d.jpg)](https://www.youtube.com/watch?v=KSrlTxFPevg "perspective_flip_phi")
 
-# perlin_persistence
+### perlin_persistence
 [![perlin_persistence](https://user-images.githubusercontent.com/121192995/210272614-490fb04d-c6df-4da5-91ef-3167081067bd.jpg)](https://www.youtube.com/watch?v=O69WRHjhpYY "perlin_persistence")
 
