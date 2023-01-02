@@ -1,0 +1,1 @@
+This page will contain info on img and video inits. 
