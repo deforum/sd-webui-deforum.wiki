@@ -13,3 +13,8 @@ _**Note that clicking on the youtube previews below will open a youtube link. GI
 ### FOV (Field Of View)
 [![FOV](https://user-images.githubusercontent.com/121192995/210272072-39ea91bd-8167-481b-9993-3c4963662035.jpg)](https://www.youtube.com/watch?v=0Dr1tguOJ68 "FOV")
 
+### Cadence
+[![Cadence](https://user-images.githubusercontent.com/121192995/210272214-f5352c42-9699-4f1f-bfd1-28f28f9cf995.jpg)](https://www.youtube.com/watch?v=R-LXIufuGmk "Cadence")
+
+
+
