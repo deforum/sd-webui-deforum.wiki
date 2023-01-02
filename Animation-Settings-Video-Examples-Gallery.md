@@ -1,4 +1,4 @@
-This page will list videos that shows the various animation and motion parameters in work, with comparisons. 
+_**Note that clicking on the youtube previews below will open a youtube link. GIFs coming soon. **_
 
 
 ### rotation_3d_z
