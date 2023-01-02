@@ -112,6 +112,38 @@ Please use [this guide](https://docs.google.com/document/d/1I9zJfmmJd9l6aEdPa_JZ
 
 
 ### Exposure/Contrast Conditional Settings
+* **mean_scale**
+* **var_scale**
+* **exposure_scale**
+* **exposure_target**
+
 ### Color Match Conditional Settings
+* **colormatch_scale**
+* **colormatch_image**
+* **colormatch_n_colors**
+* **ignore_sat_weight**
+
 ### CLIP\Aesthetics Conditional Settings
+* **clip_name**
+* **clip_scale**
+* **aesthetics_scale**
+* **cutn**
+* **cut_pow**
+
+### Other Conditional Settings
+* **init_mse_scale**
+* **init_mse_image**
+* **blue_scale**
+
 ### Conditional Gradient Settings
+* **gradient_wrt**
+* **gradient_add_to**
+* **ecode_method**
+* **grad_threshold_type**
+* **clamp_grad_threshold**
+* **clamp_start**
+* **clamp_stop**
+* **grad_inject_timing**
+
+
+
