@@ -56,9 +56,9 @@
 
 ### Noise Parameters
 * **noise_schedule** is a global operator to control the amount of to add per frame for diffusion diversity.
-* **noise_type** is a global operator to control the type of noise that is applied to the images during the run. Allowed values: ```perlin``` and ```uniform```.  <br/>
-_**Perlin**_ is a more natural looking noise. It is heterogeneous and less sharp than uniform noise, this way it is more likely that new details will _appear in a more coherent way. It's the new default settings. <br/>_
-_**Uniform**_ is the old type of noise that is, well, uniform. Controlled solely by ```noise_schedule```.
+* **noise_type** is a global operator to control the type of noise that is applied to the images during the run. <br/>
+```Perlin``` is a more natural looking noise. It is heterogeneous and less sharp than uniform noise, this way it is more likely that new details will _appear in a more coherent way. It's the new default settings. <br/>_
+```Uniform``` is the old type of noise that is, well, uniform. Controlled solely by ```noise_schedule```.
 * **perlin_w** is used only when ```noise_type=perlin```, and it controls the width of the Perlin sample. Lower values will make larger noise regions. Think of it as inverse brush stroke width. The greater this setting, the smaller details it will affect.
 * **perlin_h** is used only when ```noise_type=perlin```, and it controls the height of the Perlin sample. Lower values will make larger noise regions. Think of it as inverse brush stroke width. The greater this setting, the smaller details it will affect.
 * **perlin_octaves** is used only when ```noise_type=perlin```, and it control the number of Perlin noise octaves, that is the count of P-noise iterations. Higher values will make the noise more soft and smoke-like, whereas lower values will make it look more organic and spotty. It is limited by 8 octaves as the resulting gain will run out of bounds.
@@ -67,14 +67,15 @@ _**Uniform**_ is the old type of noise that is, well, uniform. Controlled solely
 ### 3D Depth Warping Parameters
 * **use_depth_warping** is used only in 3D mode. It should be enabled always as without it 3D mode isn't 3D mode. It actually tells Deforum to warp the image dynaimcally using its 3D sub-models ([MiDaS](https://github.com/isl-org/MiDaS) and [AdaBins](https://github.com/shariqfarooq123/AdaBins)).
 * **midas_weight** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets a midpoint at which a depthmap is to be drawn. _Range: -1 to +1._ 
-* **padding_mode** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it instructs the handling of pixels outside the field of view as they come into the scene. 
-Allowed values: ```border```, ```reflection``` and ```zeros```. <br/>
-_**border**_ will attempt to use the edges of the canvas as the pixels to be drawn. <br/>
-_**reflection**_ will attempt to approximate the image and tile/repeat pixels. <br/>
-_**zeros**_ will not add any new pixel information. <br/>
+* **padding_mode** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it instructs the handling of pixels outside the field of view as they come into the scene. <br/>
+```border``` will attempt to use the edges of the canvas as the pixels to be drawn. <br/>
+```reflection``` will attempt to approximate the image and tile/repeat pixels. <br/>
+```zeros``` will not add any new pixel information. <br/>
 Recommended value: ```border```.
-* **sampling_mode** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets the sampling mode. 
-Allowed values: ```bicubic```, ```bilinear``` and ```nearest```. <br/>
+* **sampling_mode** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets the sampling mode. <br>
+```bicubic``` <br/>
+```bilinear``` <br/>
+```nearest```. <br/>
 * **save_depth_maps** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets whether or not to save a greyscale depth-map of each image in addition to the regular output image. 
 
 
