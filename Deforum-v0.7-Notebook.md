@@ -54,7 +54,7 @@ jupyter serverextension enable --py jupyter_http_over_ws
 jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0
 ```
 The first command will activate your dsd environment; the second one is only needed to be run a single time to enable connections to jupyter or colab, and the last one actually launches the jupyter back-end and gives you a URL which you will need to copy-paste into your colab browser windows as follows: <br>
-In your local copy of the deforum notebook browser tab click the arrow next to the connect button, then choose ```Connect to a local runtime:```
+In your local copy of the deforum notebook browser tab click the arrow next to the connect button, then choose ```Connect to a local runtime:``` <br>
 ![image](https://user-images.githubusercontent.com/121192995/210267057-06d513e1-4e2d-461d-8850-f6845bc8fc99.png) <br>
 Paste the second URL you got from the latest command (the one that starts with localhost) to the URL field and press connect: <br>
 ![image](https://user-images.githubusercontent.com/121192995/210267309-e843a676-894f-4846-85b1-377c1e223739.png) <br>
