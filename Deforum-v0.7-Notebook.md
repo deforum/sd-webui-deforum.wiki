@@ -90,7 +90,26 @@ With the `dsd` environment removed, you can start over with a fresh installation
 ## Running in the cloud - Google Colab (RECOMMENDED)
 Just open the [latest Deforum (v0.7) notebook](https://colab.research.google.com/github/deforum-art/deforum-stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb), press connect in the upper right corner, and enjoy!
 ## Exclusive features
-### Hybrid Video mode for 2D/3D animations
+### Hybrid Video mode for 2D/3D animations\
+* **hybrid_video_generate_inputframes**
+* **hybrid_video_use_first_frame_as_init_image**
+* **hybrid_video_motion**
+* **hybrid_video_flow_method**
+* **hybrid_video_composite**
+* **hybrid_video_comp_mask_type**
+* **hybrid_video_comp_mask_inverse**
+* **hybrid_video_comp_mask_equalize**
+* **hybrid_video_comp_mask_auto_contrast**
+* **hybrid_video_comp_save_extra_frames**
+* **hybrid_video_use_video_as_mse_image**
+* **hybrid_video_comp_alpha_schedule**
+* **hybrid_video_comp_mask_blend_alpha_schedule**
+* **hybrid_video_comp_mask_contrast_schedule**
+* **hybrid_video_comp_mask_auto_contrast_cutoff_high_schedule**
+* **hybrid_video_comp_mask_auto_contrast_cutoff_low_schedule**
+
+
+
 ### Exposure/Contrast Conditional Settings
 ### Color Match Conditional Settings
 ### CLIP\Aesthetics Conditional Settings
