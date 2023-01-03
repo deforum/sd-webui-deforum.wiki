@@ -89,6 +89,6 @@ Original mp4s:
 [sigma=100](https://user-images.githubusercontent.com/121192995/210431168-bd80dd6d-1ecd-4d43-a022-62b764c54bd9.mp4) 
 
 ### 2D zoom
-[![2d zoom](https://user-images.githubusercontent.com/121192995/210380061-9a675cda-73ff-499d-b1ff-641466d5a510.jpg)](https://www.youtube.com/shorts/C2aLUpADajw "2d zoom") <br>
-Settings file to reproduce: [2dZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337447/2dZoomCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```zoom```.
+[![2d zoom](https://user-images.githubusercontent.com/121192995/210380061-9a675cda-73ff-499d-b1ff-641466d5a510.jpg)](https://www.youtube.com/shorts/C2aLUpADajw "2d zoom")
+The only parameter that was changed in these videos is ```zoom```. <br>
+Settings file to reproduce: [2dZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337447/2dZoomCompSettings.txt)
