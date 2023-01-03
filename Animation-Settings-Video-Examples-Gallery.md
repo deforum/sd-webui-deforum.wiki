@@ -31,4 +31,5 @@ _**Note that clicking on the youtube previews below will open a youtube link. GI
 ### Anti Blur 2D Static Zoom amount_schedule
 [![anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210350640-f869cf7a-3b7e-40ff-86e2-3c8195063582.jpg)](https://www.youtube.com/watch?v=qg5ZG--hP4Y "anti-blur amount_schedule")
 Settings file to reproduce: [2DStaticZoomAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336279/2DStaticZoomAntiBlurAmountCompSettings.txt) <br>
-The only parameters that was changed in these videos is ```amount_schedule```. You might also need to change your ```outdir``` for it to run properly. 
+The only parameters that was changed in these videos is ```amount_schedule```. You might also need to change your ```outdir``` for it to run properly. <br>
+Model used: SD v1.5 with its updated VAE.
