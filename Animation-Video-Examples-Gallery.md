@@ -69,13 +69,13 @@ The only parameter that was changed in these videos is ```amount_schedule```.
 Settings file to reproduce: [2DZoomOutAntiBlurSigmaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337331/2DZoomOutAntiBlurSigmaCompSettings.txt) <br>
 The only parameter that was changed in these videos is ```sigma_schedule```. <br>
 Original mp4s:
-[sigma=0;](https://user-images.githubusercontent.com/121192995/210431123-d0044e90-42f7-456a-b3ad-addb064cdce3.mp4) 
-[sigma=0.6;](https://user-images.githubusercontent.com/121192995/210431238-06d7a12f-403e-45e0-8f76-953fb63a2eee.mp4) 
-[sigma=1;](https://user-images.githubusercontent.com/121192995/210431216-eab4c451-42e9-409f-b57f-cba2614944c8.mp4) 
-[sigma=5;](https://user-images.githubusercontent.com/121192995/210431198-9915eca7-ca88-4bdd-9701-510272a9bb91.mp4) 
-[sigma=10;](https://user-images.githubusercontent.com/121192995/210431963-3f76d759-4aad-45b0-b304-d1029b185c39.mp4)
-[sigma=25;](https://user-images.githubusercontent.com/121192995/210431339-bdef4694-7d57-40ea-970a-9b6e94f3aaa7.mp4) 
-[sigma=50;](https://user-images.githubusercontent.com/121192995/210431284-ad40e9f3-0bae-4e69-85df-e101055aea9d.mp4) 
+[sigma=0](https://user-images.githubusercontent.com/121192995/210431123-d0044e90-42f7-456a-b3ad-addb064cdce3.mp4);
+[sigma=0.6](https://user-images.githubusercontent.com/121192995/210431238-06d7a12f-403e-45e0-8f76-953fb63a2eee.mp4);
+[sigma=1](https://user-images.githubusercontent.com/121192995/210431216-eab4c451-42e9-409f-b57f-cba2614944c8.mp4);
+[sigma=5](https://user-images.githubusercontent.com/121192995/210431198-9915eca7-ca88-4bdd-9701-510272a9bb91.mp4);
+[sigma=10](https://user-images.githubusercontent.com/121192995/210431963-3f76d759-4aad-45b0-b304-d1029b185c39.mp4);
+[sigma=25](https://user-images.githubusercontent.com/121192995/210431339-bdef4694-7d57-40ea-970a-9b6e94f3aaa7.mp4);
+[sigma=50](https://user-images.githubusercontent.com/121192995/210431284-ad40e9f3-0bae-4e69-85df-e101055aea9d.mp4);
 [sigma=100](https://user-images.githubusercontent.com/121192995/210431168-bd80dd6d-1ecd-4d43-a022-62b764c54bd9.mp4) 
 
 ### 2D zoom
