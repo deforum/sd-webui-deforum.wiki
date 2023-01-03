@@ -28,3 +28,5 @@ _**Note that clicking on the youtube previews below will open a youtube link. GI
 ### perlin_persistence
 [![perlin_persistence](https://user-images.githubusercontent.com/121192995/210272614-490fb04d-c6df-4da5-91ef-3167081067bd.jpg)](https://www.youtube.com/watch?v=O69WRHjhpYY "perlin_persistence")
 
+### Anti Blur 2D Static Zoom amount_schedule
+[![anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210350640-f869cf7a-3b7e-40ff-86e2-3c8195063582.jpg)](https://www.youtube.com/watch?v=qg5ZG--hP4Y "anti-blur amount_schedule")
