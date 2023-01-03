@@ -12,7 +12,17 @@ _The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s and/ or GIF
 ### rotation_3d_z
 [![rotation_3d_z](https://user-images.githubusercontent.com/121192995/210271265-717b3095-803d-4389-9312-b162d185269b.png)](https://www.youtube.com/watch?v=1FZSHVlZ6So "rotation_3d_z")
 Settings file to reproduce: [3DRotationZCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336315/3DRotationZCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```rotation_3d_z```.
+The only parameter that was changed in these videos is ```rotation_3d_z```. <br>
+[rotation_3d_z=0/reference](https://user-images.githubusercontent.com/121192995/210433003-fb348be1-6424-42a1-bf3e-e6973c8fcf73.mp4);
+[rotation_3d_z=1](https://user-images.githubusercontent.com/121192995/210432746-24a4ce74-2ef5-43b1-8062-bcc09203ea81.mp4);
+[rotation_3d_z=2](https://user-images.githubusercontent.com/121192995/210432778-3517cd67-aa8d-404a-9048-c7fe971b9790.mp4);
+[rotation_3d_z=4](https://user-images.githubusercontent.com/121192995/210432803-4d97b2a9-1ae9-4e46-a2f1-d286adad5940.mp4);
+[rotation_3d_z=8](https://user-images.githubusercontent.com/121192995/210432838-7d267bfb-c5d9-4bbf-b230-477f2130b270.mp4);
+[rotation_3d_z=-1](https://user-images.githubusercontent.com/121192995/210432710-6dbf784f-9c12-42d9-b75d-1aaf78f0fd18.mp4);
+[rotation_3d_z=-2](https://user-images.githubusercontent.com/121192995/210432901-3098b651-69ad-4864-8515-04ccc838fc12.mp4);
+[rotation_3d_z=-4](https://user-images.githubusercontent.com/121192995/210432920-d86a3804-ab5b-43bf-a43c-e703b5bf3fa7.mp4);
+[rotation_3d_z=-8](https://user-images.githubusercontent.com/121192995/210432947-ac0b7d9f-7c61-49ea-86f4-59e8a681c22a.mp4)
+
 
 ### rotation_3d_y
 [![rotation_3d_y](https://user-images.githubusercontent.com/121192995/210271744-b5f403eb-5ecf-4c50-8f7b-4a944e478c96.png)](https://www.youtube.com/watch?v=nuwevWrYKDk "rotation_3d_y")
