@@ -1,8 +1,7 @@
 ## Single-parameter change comparison videos
 _**Note that clicking on the youtube previews below will open a youtube link.**_ 
 
-This page is updated almost daily. All of the videos are 15 FPS and made using the SD V1.5 model with its VAE, unless stated otherwise. <br>
-
+This page is updated almost daily. All of the videos are 15 FPS and made using the SD V1.5 model with its VAE, unless stated otherwise. 
 
 The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s and/ or GIFs of all the individual videos will be uploaded in the future. 
 
