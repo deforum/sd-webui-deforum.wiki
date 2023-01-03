@@ -59,9 +59,16 @@ The only parameter that was changed in these videos is ```perlin_persistence```.
 Settings file to reproduce: [2DStaticZoomAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336279/2DStaticZoomAntiBlurAmountCompSettings.txt) <br>
 The only parameter that was changed in these videos is ```amount_schedule```.
 
+### Anti Blur 2D Zoom-In amount_schedule
+[![2D anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210378252-5bdee03f-8b59-46c0-a3b7-f134898801e8.jpg)](https://www.youtube.com/watch?v=_lzIKlfY-88 "2D anti-blur amount_schedule")
+Settings file to reproduce: [2DZoomInAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337375/2DZoomInAntiBlurAmountCompSettings.txt) <br>
+The only parameter that was changed in these videos is ```amount_schedule```.
+
 ### Anti Blur 2D Zoom-Out sigma_schedule
 [![2D anti-blur sigma_schedule](https://user-images.githubusercontent.com/121192995/210376869-0909eb03-3e93-41bc-b3b8-4cc93d60df51.jpg)](https://www.youtube.com/watch?v=mjrz85hPvlY "2D anti-blur sigma_schedule")
 Settings file to reproduce: [2DZoomOutAntiBlurSigmaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337331/2DZoomOutAntiBlurSigmaCompSettings.txt) <br>
 The only parameter that was changed in these videos is ```sigma_schedule```.
+
+
 
 
