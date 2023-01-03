@@ -3,7 +3,7 @@ _**Note that clicking on the youtube previews below will open a youtube link.**_
 
 _This page is updated almost daily._
 
-In this section all of the comparison videos are sharing the same settings except for one single parameter. The changed parameter is in the name of the video, and in the info below the video.
+In this section all of the comparison videos are sharing the same settings except for one single parameter that is changed. The changed parameter is in the name of the videos, and in the info below the videos.
 All of the videos are 15 FPS and made using the SD V1.5 model with its VAE, unless stated otherwise. 
 
 _The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s and/ or GIFs of all the individual videos will be uploaded in the future._
