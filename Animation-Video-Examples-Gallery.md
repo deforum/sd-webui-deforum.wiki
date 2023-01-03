@@ -1,4 +1,4 @@
-## Single-Parameter change comparison videos
+## Single-parameter change comparison videos
 _**Note that clicking on the youtube previews below will open a youtube link.**_ 
 
 This page is updated almost daily. All of the videos are made using the SD V1.5 model with its VAE, unless stated otherwise. They are all 15 FPS as well.  
