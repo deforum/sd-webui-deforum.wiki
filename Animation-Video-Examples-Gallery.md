@@ -7,7 +7,7 @@ In this section all of the comparison videos are sharing the same settings excep
 
 All of the videos are 15 FPS and made using the SD V1.5 model with its VAE, unless stated otherwise. 
 
-_The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s and/ or GIFs of all the individual videos will be uploaded in the future._
+_The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s of each of the individual example video should be listed under the video preview window._
 
 ### rotation_3d_z
 [![rotation_3d_z](https://user-images.githubusercontent.com/121192995/210271265-717b3095-803d-4389-9312-b162d185269b.png)](https://www.youtube.com/watch?v=1FZSHVlZ6So "rotation_3d_z")
