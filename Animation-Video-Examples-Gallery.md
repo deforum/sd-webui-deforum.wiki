@@ -11,9 +11,9 @@ _The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s and/ or GIF
 
 ### rotation_3d_z
 [![rotation_3d_z](https://user-images.githubusercontent.com/121192995/210271265-717b3095-803d-4389-9312-b162d185269b.png)](https://www.youtube.com/watch?v=1FZSHVlZ6So "rotation_3d_z")
-Settings file to reproduce: [3DRotationZCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336315/3DRotationZCompSettings.txt) <br>
 The only parameter that was changed in these videos is ```rotation_3d_z```. <br>
-Original raw unedited mp4s: [rotation_3d_z=0/reference](https://user-images.githubusercontent.com/121192995/210433003-fb348be1-6424-42a1-bf3e-e6973c8fcf73.mp4);
+Settings file to reproduce: [3DRotationZCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336315/3DRotationZCompSettings.txt) <br>
+Original mp4s: [rotation_3d_z=0/reference](https://user-images.githubusercontent.com/121192995/210433003-fb348be1-6424-42a1-bf3e-e6973c8fcf73.mp4);
 [rotation_3d_z=1](https://user-images.githubusercontent.com/121192995/210432746-24a4ce74-2ef5-43b1-8062-bcc09203ea81.mp4);
 [rotation_3d_z=2](https://user-images.githubusercontent.com/121192995/210432778-3517cd67-aa8d-404a-9048-c7fe971b9790.mp4);
 [rotation_3d_z=4](https://user-images.githubusercontent.com/121192995/210432803-4d97b2a9-1ae9-4e46-a2f1-d286adad5940.mp4);
@@ -26,58 +26,58 @@ Original raw unedited mp4s: [rotation_3d_z=0/reference](https://user-images.gith
 
 ### rotation_3d_y
 [![rotation_3d_y](https://user-images.githubusercontent.com/121192995/210271744-b5f403eb-5ecf-4c50-8f7b-4a944e478c96.png)](https://www.youtube.com/watch?v=nuwevWrYKDk "rotation_3d_y")
-Settings file to reproduce: [3DRotationYCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336322/3DRotationYCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```rotation_3d_y```. 
+The only parameter that was changed in these videos is ```rotation_3d_y```.<br>
+Settings file to reproduce: [3DRotationYCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336322/3DRotationYCompSettings.txt)
 
 ### rotation_3d_x
 [![rotation_3d_x](https://user-images.githubusercontent.com/121192995/210271968-7cd9b1f8-1b0c-492e-ac5a-aec09a8bc18a.png)](https://www.youtube.com/watch?v=pQaF1mSB4s4 "rotation_3d_x")
-Settings file to reproduce: [3DRotationXCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336328/3DRotationXCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```rotation_3d_x```. 
+The only parameter that was changed in these videos is ```rotation_3d_x```. <br>
+Settings file to reproduce: [3DRotationXCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336328/3DRotationXCompSettings.txt)
 
 ### FOV (Field Of View)
 [![FOV](https://user-images.githubusercontent.com/121192995/210272072-39ea91bd-8167-481b-9993-3c4963662035.jpg)](https://www.youtube.com/watch?v=0Dr1tguOJ68 "FOV")
+The only parameter that was changed in these videos is ```fov_schedule```. <br>
 Settings file to reproduce: [FovVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336335/FovVid1CompSettings.txt) <br>
-The only parameter that was changed in these videos is ```fov_schedule```.
 
 ### Cadence
 [![Cadence](https://user-images.githubusercontent.com/121192995/210272214-f5352c42-9699-4f1f-bfd1-28f28f9cf995.jpg)](https://www.youtube.com/watch?v=R-LXIufuGmk "Cadence")
-Settings file to reproduce: [3DCadenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336424/3DCadenceVid1CompSettings.txt) <br>
-The only parameter that was changed in these videos is ```diffusion_cadence```. 
+The only parameter that was changed in these videos is ```diffusion_cadence```. <br>
+Settings file to reproduce: [3DCadenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336424/3DCadenceVid1CompSettings.txt)
 
 ### perspective_flip_theta
 [![perspective_flip_theta](https://user-images.githubusercontent.com/121192995/210272314-534872f9-72e0-4658-998b-09c0d0019029.jpg)](https://www.youtube.com/watch?v=mYrIRYRHe1I "perspective_flip_theta")
+The only parameter that was changed in these videos is ```perspective_flip_theta```. <br>
 Settings file to reproduce: [2DPerspectiveFlipThetaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336399/2DPerspectiveFlipThetaCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```perspective_flip_theta```.
 
 ### perspective_flip_gamma
 [![perspective_flip_gamma](https://user-images.githubusercontent.com/121192995/210272405-e94fedd3-0808-4677-91a5-5858c6a754cd.jpg)](https://www.youtube.com/watch?v=DKr-yYa-osY "perspective_flip_gamma")
-Settings file to reproduce: [2DPerspectiveFlipGammaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336406/2DPerspectiveFlipGammaCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```perspective_flip_gamma```.
+The only parameter that was changed in these videos is ```perspective_flip_gamma```. <br>
+Settings file to reproduce: [2DPerspectiveFlipGammaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336406/2DPerspectiveFlipGammaCompSettings.txt)
 
 ### perspective_flip_phi
 [![perspective_flip_phi](https://user-images.githubusercontent.com/121192995/210272521-5ffc1c54-354d-4616-8db4-75bb1746c30d.jpg)](https://www.youtube.com/watch?v=KSrlTxFPevg "perspective_flip_phi")
-Settings file to reproduce: [2DPerspectiveFlipPhiCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336415/2DPerspectiveFlipPhiCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```perspective_flip_phi```.
+The only parameter that was changed in these videos is ```perspective_flip_phi```. <br>
+Settings file to reproduce: [2DPerspectiveFlipPhiCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336415/2DPerspectiveFlipPhiCompSettings.txt) 
 
 ### perlin_persistence
 [![perlin_persistence](https://user-images.githubusercontent.com/121192995/210272614-490fb04d-c6df-4da5-91ef-3167081067bd.jpg)](https://www.youtube.com/watch?v=O69WRHjhpYY "perlin_persistence")
-Settings file to reproduce: [3DPerlinPersistenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336384/3DPerlinPersistenceVid1CompSettings.txt) <br>
-The only parameter that was changed in these videos is ```perlin_persistence```.
+The only parameter that was changed in these videos is ```perlin_persistence```. <br>
+Settings file to reproduce: [3DPerlinPersistenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336384/3DPerlinPersistenceVid1CompSettings.txt) 
 
 ### Anti Blur 2D Static Zoom amount_schedule
 [![2D anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210350640-f869cf7a-3b7e-40ff-86e2-3c8195063582.jpg)](https://www.youtube.com/watch?v=qg5ZG--hP4Y "2D anti-blur amount_schedule")
-Settings file to reproduce: [2DStaticZoomAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336279/2DStaticZoomAntiBlurAmountCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```amount_schedule```.
+The only parameter that was changed in these videos is ```amount_schedule```. <br>
+Settings file to reproduce: [2DStaticZoomAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336279/2DStaticZoomAntiBlurAmountCompSettings.txt) 
 
 ### Anti Blur 2D Zoom-In amount_schedule
 [![2D anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210378252-5bdee03f-8b59-46c0-a3b7-f134898801e8.jpg)](https://www.youtube.com/watch?v=_lzIKlfY-88 "2D anti-blur amount_schedule")
-Settings file to reproduce: [2DZoomInAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337375/2DZoomInAntiBlurAmountCompSettings.txt) <br>
-The only parameter that was changed in these videos is ```amount_schedule```.
+The only parameter that was changed in these videos is ```amount_schedule```. <br>
+Settings file to reproduce: [2DZoomInAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337375/2DZoomInAntiBlurAmountCompSettings.txt) 
 
 ### Anti Blur 2D Zoom-Out sigma_schedule
 [![2D anti-blur sigma_schedule](https://user-images.githubusercontent.com/121192995/210376869-0909eb03-3e93-41bc-b3b8-4cc93d60df51.jpg)](https://www.youtube.com/watch?v=mjrz85hPvlY "2D anti-blur sigma_schedule")
-Settings file to reproduce: [2DZoomOutAntiBlurSigmaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337331/2DZoomOutAntiBlurSigmaCompSettings.txt) <br>
 The only parameter that was changed in these videos is ```sigma_schedule```. <br>
+Settings file to reproduce: [2DZoomOutAntiBlurSigmaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337331/2DZoomOutAntiBlurSigmaCompSettings.txt) <br>
 Original mp4s:
 [sigma=0](https://user-images.githubusercontent.com/121192995/210431123-d0044e90-42f7-456a-b3ad-addb064cdce3.mp4);
 [sigma=0.6](https://user-images.githubusercontent.com/121192995/210431238-06d7a12f-403e-45e0-8f76-953fb63a2eee.mp4);
