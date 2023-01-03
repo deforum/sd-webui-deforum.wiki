@@ -1,7 +1,9 @@
 ## Single-Parameter change comparison videos
-_**Note that clicking on the youtube previews below will open a youtube link. GIFs coming soon™.**_ 
+_**Note that clicking on the youtube previews below will open a youtube link.**_ 
 
-This page is updated almost daily. All of the videos are made using the SD V1.5 model with its VAE, unless stated otherwise. They are all 15 FPS as well. 
+This page is updated almost daily. All of the videos are made using the SD V1.5 model with its VAE, unless stated otherwise. They are all 15 FPS as well.  
+
+The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s and/ or GIFs of all the individual videos will be uploaded in the future. 
 
 ### rotation_3d_z
 [![rotation_3d_z](https://user-images.githubusercontent.com/121192995/210271265-717b3095-803d-4389-9312-b162d185269b.png)](https://www.youtube.com/watch?v=1FZSHVlZ6So "rotation_3d_z")
