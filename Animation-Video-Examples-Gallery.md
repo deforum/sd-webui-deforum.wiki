@@ -13,7 +13,7 @@ _The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s and/ or GIF
 [![rotation_3d_z](https://user-images.githubusercontent.com/121192995/210271265-717b3095-803d-4389-9312-b162d185269b.png)](https://www.youtube.com/watch?v=1FZSHVlZ6So "rotation_3d_z")
 Settings file to reproduce: [3DRotationZCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336315/3DRotationZCompSettings.txt) <br>
 The only parameter that was changed in these videos is ```rotation_3d_z```. <br>
-[rotation_3d_z=0/reference](https://user-images.githubusercontent.com/121192995/210433003-fb348be1-6424-42a1-bf3e-e6973c8fcf73.mp4);
+Original raw unedited mp4s: [rotation_3d_z=0/reference](https://user-images.githubusercontent.com/121192995/210433003-fb348be1-6424-42a1-bf3e-e6973c8fcf73.mp4);
 [rotation_3d_z=1](https://user-images.githubusercontent.com/121192995/210432746-24a4ce74-2ef5-43b1-8062-bcc09203ea81.mp4);
 [rotation_3d_z=2](https://user-images.githubusercontent.com/121192995/210432778-3517cd67-aa8d-404a-9048-c7fe971b9790.mp4);
 [rotation_3d_z=4](https://user-images.githubusercontent.com/121192995/210432803-4d97b2a9-1ae9-4e46-a2f1-d286adad5940.mp4);
