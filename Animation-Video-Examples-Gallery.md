@@ -29,9 +29,8 @@ Original mp4s: [rotation_3d_z=0/reference](https://user-images.githubusercontent
 ### rotation_3d_y
 [![rotation_3d_y](https://user-images.githubusercontent.com/121192995/210271744-b5f403eb-5ecf-4c50-8f7b-4a944e478c96.png)](https://www.youtube.com/watch?v=nuwevWrYKDk "rotation_3d_y")
 The only parameter that was changed in these videos is ```rotation_3d_y```.<br>
-Settings file to reproduce: [3DRotationYCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336322/3DRotationYCompSettings.txt)
-
-[rotation_3d_y=0](https://user-images.githubusercontent.com/121192995/210454545-8e8d7096-0604-466d-bf0e-59fec5b349be.mp4);
+Settings file to reproduce: [3DRotationYCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336322/3DRotationYCompSettings.txt) <br>
+Original mp4s: [rotation_3d_y=0](https://user-images.githubusercontent.com/121192995/210454545-8e8d7096-0604-466d-bf0e-59fec5b349be.mp4);
 [rotation_3d_y=0.5](https://user-images.githubusercontent.com/121192995/210454556-28d6f1f5-0c74-45e9-8507-2f4043f04c33.mp4);
 [rotation_3d_y=1](https://user-images.githubusercontent.com/121192995/210454578-f3aa1b9e-4ecc-4eb2-8952-9316c35c1271.mp4);
 [rotation_3d_y=2](https://user-images.githubusercontent.com/121192995/210454594-81892bf2-56ff-47d0-a374-84a482835527.mp4);
