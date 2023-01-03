@@ -25,7 +25,6 @@ Original mp4s: [rotation_3d_z=0/reference](https://user-images.githubusercontent
 [rotation_3d_z=-4](https://user-images.githubusercontent.com/121192995/210432920-d86a3804-ab5b-43bf-a43c-e703b5bf3fa7.mp4);
 [rotation_3d_z=-8](https://user-images.githubusercontent.com/121192995/210432947-ac0b7d9f-7c61-49ea-86f4-59e8a681c22a.mp4)
 
-
 ### rotation_3d_y
 [![rotation_3d_y](https://user-images.githubusercontent.com/121192995/210271744-b5f403eb-5ecf-4c50-8f7b-4a944e478c96.png)](https://www.youtube.com/watch?v=nuwevWrYKDk "rotation_3d_y")
 The only parameter that was changed in these videos is ```rotation_3d_y```.<br>
@@ -42,7 +41,13 @@ Original mp4s: [rotation_3d_y=0](https://user-images.githubusercontent.com/12119
 ### rotation_3d_x
 [![rotation_3d_x](https://user-images.githubusercontent.com/121192995/210271968-7cd9b1f8-1b0c-492e-ac5a-aec09a8bc18a.png)](https://www.youtube.com/watch?v=pQaF1mSB4s4 "rotation_3d_x")
 The only parameter that was changed in these videos is ```rotation_3d_x```. <br>
-Settings file to reproduce: [3DRotationXCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336328/3DRotationXCompSettings.txt)
+Settings file to reproduce: [3DRotationXCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336328/3DRotationXCompSettings.txt) <br>
+Original mp4s: [rotation_3d_x=0](https://user-images.githubusercontent.com/121192995/210459340-d7e65292-3edf-4ef9-b104-653898e60576.mp4);
+[rotation_3d_x=0.5](https://user-images.githubusercontent.com/121192995/210459358-0969abd6-af80-4a02-8aa2-10b75785aaff.mp4);
+[rotation_3d_x=1](https://user-images.githubusercontent.com/121192995/210459372-ee668956-f7ba-4ae9-a558-57c4b34c2af9.mp4);
+[rotation_3d_x=2](https://user-images.githubusercontent.com/121192995/210459383-b63324c5-d003-4f21-9a0c-5ab0acc3f256.mp4);
+[rotation_3d_x=-1](https://user-images.githubusercontent.com/121192995/210459399-ef8e882e-08f9-457d-87e7-231ec8495a19.mp4);
+[rotation_3d_x=-2](https://user-images.githubusercontent.com/121192995/210459405-5386a0d9-5f01-4059-9d01-00e1885b21d6.mp4)
 
 ### FOV (Field Of View)
 [![FOV](https://user-images.githubusercontent.com/121192995/210272072-39ea91bd-8167-481b-9993-3c4963662035.jpg)](https://www.youtube.com/watch?v=0Dr1tguOJ68 "FOV")
