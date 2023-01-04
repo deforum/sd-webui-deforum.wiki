@@ -10,7 +10,6 @@ All of the videos are 15 FPS and made using the SD V1.5 model with its VAE, unle
 _The youtube versions are upscaled 2x using Topaz Video Ai. RAW mp4s of each of the individual example video should be listed under the videos preview window._ <br>
 \* You might want to check out the raw mp4s in the noise-related videos, as the youtube versions are upscaled and therefore might not show the full-picture noise wise. 
 
-
 ### rotation_3d_z
 [![rotation_3d_z](https://user-images.githubusercontent.com/121192995/210271265-717b3095-803d-4389-9312-b162d185269b.png)](https://www.youtube.com/watch?v=1FZSHVlZ6So "rotation_3d_z")
 The only parameter that was changed in these videos is ```rotation_3d_z```. <br>
@@ -53,6 +52,14 @@ Original mp4s: [rotation_3d_x=0](https://user-images.githubusercontent.com/12119
 [![FOV](https://user-images.githubusercontent.com/121192995/210272072-39ea91bd-8167-481b-9993-3c4963662035.jpg)](https://www.youtube.com/watch?v=0Dr1tguOJ68 "FOV")
 The only parameter that was changed in these videos is ```fov_schedule```. <br>
 Settings file to reproduce: [FovVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336335/FovVid1CompSettings.txt) <br>
+Originl mp4s: [fov=20](https://user-images.githubusercontent.com/121192995/210463822-750da893-9a15-42d0-806c-87a92f346c55.mp4);
+[fov=30](https://user-images.githubusercontent.com/121192995/210463830-8d3bee9b-c95c-4795-8588-ed102a809c6c.mp4);
+[fov=40](https://user-images.githubusercontent.com/121192995/210463837-6a862d4f-2ad5-462f-9218-5f3a3b143757.mp4);
+[fov=50](https://user-images.githubusercontent.com/121192995/210463859-a981ca01-38b3-46af-8cbe-95692012c520.mp4);
+[fov=60](https://user-images.githubusercontent.com/121192995/210463864-41611af0-4be3-4097-acf2-9dc96c39d9be.mp4);
+[fov=70](https://user-images.githubusercontent.com/121192995/210463870-b41cc3cd-2ba9-4e8f-901d-224e003f8101.mp4);
+[fov=80](https://user-images.githubusercontent.com/121192995/210463872-e105d286-069a-4238-b2e5-7291b62b1ce5.mp4);
+[fov=90](https://user-images.githubusercontent.com/121192995/210463884-a88399a3-c4ce-48b4-b8a8-7e26daee7f96.mp4)
 
 ### Cadence
 [![Cadence](https://user-images.githubusercontent.com/121192995/210272214-f5352c42-9699-4f1f-bfd1-28f28f9cf995.jpg)](https://www.youtube.com/watch?v=R-LXIufuGmk "Cadence")
