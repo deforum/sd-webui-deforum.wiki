@@ -70,6 +70,13 @@ Settings file to reproduce: [3DCadenceVid1CompSettings.txt](https://github.com/d
 [![perspective_flip_theta](https://user-images.githubusercontent.com/121192995/210272314-534872f9-72e0-4658-998b-09c0d0019029.jpg)](https://www.youtube.com/watch?v=mYrIRYRHe1I "perspective_flip_theta")
 The only parameter that was changed in these videos is ```perspective_flip_theta```. <br>
 Settings file to reproduce: [2DPerspectiveFlipThetaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336399/2DPerspectiveFlipThetaCompSettings.txt) <br>
+Original mp4s: [perspective_flip_theta Turned Off](https://user-images.githubusercontent.com/121192995/210464726-0d1381df-1cfb-4948-acef-1f2f68f0eb77.mp4);
+[perspective_flip_theta=0.25](https://user-images.githubusercontent.com/121192995/210464737-af32cca9-9013-45fc-bbfe-f8e1047f2c78.mp4);
+[perspective_flip_theta=0.5](https://user-images.githubusercontent.com/121192995/210464749-bebf5415-68d6-4b43-acf8-47b269e5063e.mp4);
+[perspective_flip_theta=0.75](https://user-images.githubusercontent.com/121192995/210464754-125c1493-f00a-4c64-a67c-4c9f4e4207a9.mp4);
+[perspective_flip_theta=-0.25](https://user-images.githubusercontent.com/121192995/210464768-45ed790d-61ab-4242-a256-320475658c16.mp4);
+[perspective_flip_theta=-0.5](https://user-images.githubusercontent.com/121192995/210464775-4daa5ad9-d10c-4db0-beca-46cb5cac1795.mp4);
+[perspective_flip_theta=-0.75](https://user-images.githubusercontent.com/121192995/210464777-19a5c8eb-0493-4418-b4de-5b51a6fbff75.mp4)
 
 ### perspective_flip_gamma
 [![perspective_flip_gamma](https://user-images.githubusercontent.com/121192995/210272405-e94fedd3-0808-4677-91a5-5858c6a754cd.jpg)](https://www.youtube.com/watch?v=DKr-yYa-osY "perspective_flip_gamma")
