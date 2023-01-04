@@ -125,6 +125,11 @@ Original mp4s:
 [sigma=50](https://user-images.githubusercontent.com/121192995/210431284-ad40e9f3-0bae-4e69-85df-e101055aea9d.mp4);
 [sigma=100](https://user-images.githubusercontent.com/121192995/210431168-bd80dd6d-1ecd-4d43-a022-62b764c54bd9.mp4) 
 
+### 'Uniform' noise_schedule 2D Static Zoom
+[![uniform_2d_static_zoom_noise_schedule](https://user-images.githubusercontent.com/121192995/210556307-b94d9a0d-2d1a-4535-a202-2174046c66ec.jpg)](https://www.youtube.com/watch?v=2CBFG3xf1_A "uniform_2d_static_zoom_noise_schedule")
+The only parameter that was changed in these videos is ```noise_schedule```. The old type Uniform noise is used in this comparison. <br>
+Settings file to reproduce: [NoiseSchedduleUniform2DStaticZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10344091/NoiseSchedduleUniform2DStaticZoomCompSettings.txt)
+
 ### 2D zoom
 [![2d zoom](https://user-images.githubusercontent.com/121192995/210380061-9a675cda-73ff-499d-b1ff-641466d5a510.jpg)](https://www.youtube.com/shorts/C2aLUpADajw "2d zoom")
 The only parameter that was changed in these videos is ```zoom```. <br>
