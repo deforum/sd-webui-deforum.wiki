@@ -89,9 +89,8 @@ Settings file to reproduce: [3DPerlinPersistenceVid1CompSettings.txt](https://gi
 ### Anti Blur 2D Static Zoom amount_schedule
 [![2D anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210350640-f869cf7a-3b7e-40ff-86e2-3c8195063582.jpg)](https://www.youtube.com/watch?v=qg5ZG--hP4Y "2D anti-blur amount_schedule")
 The only parameter that was changed in these videos is ```amount_schedule```. <br>
-Settings file to reproduce: [2DStaticZoomAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336279/2DStaticZoomAntiBlurAmountCompSettings.txt) 
-
-[amount_schedule=0](https://user-images.githubusercontent.com/121192995/210464206-5f22195d-45c9-4891-91dc-d797e1c5f105.mp4);
+Settings file to reproduce: [2DStaticZoomAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336279/2DStaticZoomAntiBlurAmountCompSettings.txt) <br>
+Original mp4s: [amount_schedule=0](https://user-images.githubusercontent.com/121192995/210464206-5f22195d-45c9-4891-91dc-d797e1c5f105.mp4);
 [amount_schedule=0.1](https://user-images.githubusercontent.com/121192995/210464226-bd4cc9be-c65a-4152-8333-b1c9b9a7be38.mp4);
 [amount_schedule=0.2](https://user-images.githubusercontent.com/121192995/210464233-1f3a49d5-2327-4ddc-b2c0-a3ef1192fac0.mp4);
 [amount_schedule=0.3](https://user-images.githubusercontent.com/121192995/210464240-8f8350bd-eb2e-4d65-9051-a5620f115142.mp4);
