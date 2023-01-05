@@ -1,3 +1,16 @@
 **Welcome to the Official Deforum Stable Diffusion wiki!**<br/><br/>
-_2nd January 2023_<br/>
+
+The following sections are available: 
+
+* [Animation Settings](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Settings)
+* [Animation Video Gallery](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Video-Examples-Gallery)
+* [Image and Video Inits](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Image-and-Video-Init(iation))
+* [MATHs in Deforum](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Maths-in-Deforum)
+* [Parseq](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Parseq)
+* [Prompts and Prompt weighting ](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Prompts-and-prompt-weighting)
+* [Deforum Notebook](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Deforum-v0.7-Notebook)
+* [Music syncing ](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Music-Syncing)
+
+
+_5th January 2023_<br/>
 **This wiki is a work in progress, please bare with us while it's being updated :)**
