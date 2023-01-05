@@ -40,10 +40,13 @@
 * **far_schedule**
 
 ### Anti-Blur Parameters
-* **kernel_schedule**
-* **sigma_schedule**
-* **amount_schedule**
-* **threshold_schedule**
+This feature tries to minimize the blurriness that is developing with the animation in some scenarios. <br>
+It makes a [Gaussian blur](https://hackaday.com/2021/07/21/what-exactly-is-a-gaussian-blur/) of the image and then subtracts it from the source in an attempt to sharpen the image in the process. <br>
+* **kernel_schedule** is used only when ```amount_schedule>0```, and it controls the dimensions of the matrix on which the distribution is computed. 
+* **sigma_schedule** is used only when ```amount_schedule>0```, and it controls the 'width' of the each blurred pixel.
+* **amount_schedule** controls how much of the difference (between the gaussian blur version of the img and the actual img) is added back.
+* **threshold_schedule** is used only when ```amount_schedule>0```, and it sets the minimum difference in pixel values that indicates an edge where sharpen must be applied. So you can protect areas of smooth tonal transition from sharpening, and avoid creation of blemishes in face, sky or water surface. <br>
+\* _read more/ references:_ [1](https://en.wikipedia.org/wiki/Quantization_(signal_processing)), [2](https://en.m.wikipedia.org/wiki/Unsharp_masking#Digital_unsharp_masking), [3](https://docs.gimp.org/2.10/en/gimp-filter-unsharp-mask.html)
 
 ### Coherence Parameters
 * **reroll_blank_frames** controls what happens if/ when deforum encounters a blank or black output image during generation of the animation.<br/>
