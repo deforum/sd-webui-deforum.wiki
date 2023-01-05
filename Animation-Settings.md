@@ -35,7 +35,7 @@
 * **seed_schedule** is used only when ```seed_behavior=schedule```, and it sets the seed for each keyframe. Last value will persist until there is a change, unlike most or all other numeric-based schedules. More info coming soon™. 
 
 ### 3D FOV (Field Of View) Parameters
-* **fov_schedule**
+* **fov_schedule** is in use only when ```animation_mode=3D```, and it adjusts the scale at which a canvas is moved in 3D by the ```translation_z``` value. Range is -180 to +180. The value follows the inverse square law of a curve in such a way that 0 FOV is undefined and will produce a blank image output. A FOV of 180 will flatten and place the canvas plane in line with the view, causing no motion in the Z direction. Negative values of FOV will cause the translation_z instructions to invert, moving in an opposite direction to the Z plane, while retaining other normal functions.A value of 30 fov is default whereas a value of 100 would cause transition in the Z direction to be more smooth and slow. Each type of art and context will benefit differently from different FOV values. (ex. “Still-life photo of an apple” will react differently than “A large room with plants”).
 * **near_schedule**
 * **far_schedule**
 
