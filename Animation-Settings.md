@@ -46,7 +46,8 @@ It makes a [Gaussian blur](https://hackaday.com/2021/07/21/what-exactly-is-a-gau
 * **sigma_schedule** is used only when ```amount_schedule>0```, and it controls the 'width' of the each blurred pixel.
 * **amount_schedule** controls how much of the difference (between the gaussian blur version of the img and the actual img) is added back.
 * **threshold_schedule** is used only when ```amount_schedule>0```, and it sets the minimum difference in pixel values that indicates an edge where sharpen must be applied. So you can protect areas of smooth tonal transition from sharpening, and avoid creation of blemishes in face, sky or water surface. <br>
-\* _read more/ references:_ [1](https://en.wikipedia.org/wiki/Quantization_(signal_processing)), [2](https://en.m.wikipedia.org/wiki/Unsharp_masking#Digital_unsharp_masking), [3](https://docs.gimp.org/2.10/en/gimp-filter-unsharp-mask.html)
+\* _read more/ references:_ [1](https://en.wikipedia.org/wiki/Quantization_(signal_processing)), [2](https://en.m.wikipedia.org/wiki/Unsharp_masking#Digital_unsharp_masking), [3](https://docs.gimp.org/2.10/en/gimp-filter-unsharp-mask.html) <br>
+_Video examples:_ [here](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Video-Examples-Gallery#anti-blur-2d-static-zoom-amount_schedule). 
 
 ### Coherence Parameters
 * **reroll_blank_frames** controls what happens if/ when deforum encounters a blank or black output image during generation of the animation.<br/>
