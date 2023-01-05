@@ -82,6 +82,25 @@ Recommended value: ```border```.
 ```nearest```. <br/>
 * **save_depth_maps** is used only when ```animation_mode=3D``` and ```use_depth_warping=true```, and it sets whether or not to save a greyscale depth-map of each image in addition to the regular output image. 
 
+### Hybrid Video mode for 2D/3D animations
+Please use [this guide](https://docs.google.com/document/d/1I9zJfmmJd9l6aEdPa_JZBbciOw-6r2CsWcesGLbCb-8/edit) for now. <br>
+* **hybrid_video_generate_inputframes**
+* **hybrid_video_use_first_frame_as_init_image**
+* **hybrid_video_motion**
+* **hybrid_video_flow_method**
+* **hybrid_video_composite**
+* **hybrid_video_comp_mask_type**
+* **hybrid_video_comp_mask_inverse**
+* **hybrid_video_comp_mask_equalize**
+* **hybrid_video_comp_mask_auto_contrast**
+* **hybrid_video_comp_save_extra_frames**
+* **hybrid_video_use_video_as_mse_image**
+* **hybrid_video_comp_alpha_schedule**
+* **hybrid_video_comp_mask_blend_alpha_schedule**
+* **hybrid_video_comp_mask_contrast_schedule**
+* **hybrid_video_comp_mask_auto_contrast_cutoff_high_schedule**
+* **hybrid_video_comp_mask_auto_contrast_cutoff_low_schedule**
+
 
 
 
