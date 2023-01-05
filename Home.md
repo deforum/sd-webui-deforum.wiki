@@ -1,4 +1,4 @@
-**Welcome to the Official Deforum Stable Diffusion wiki!**<br/><br/>
+**Welcome to the Official Deforum Stable Diffusion wiki!**
 
 The following sections are available: 
 
