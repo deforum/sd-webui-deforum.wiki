@@ -2,9 +2,9 @@
  All parameters that end with `_schedule` can be keyframed - have different values for different frame numbers during the animation. <br>
 The syntax is the same for keyframing all of the various schedule parameters, however their behaviour can be different. First, let's consider the following keyframing values of an imaginary parameter:  ```0:(0), 1:(1), 5:(5), 10:(10)```. <br>
 At frame 0 we set a value of 0, at frame 1 a value of 1, at frame 5 a value of 5 and at frame 10 a value of 10. <br>
-However, depending on the param used, the values between the frames won't necessarily stay the same until the next new value, but will instead move linearly towards the next value, frame by frame. So in a param that behaves linearly, the actual values of the first 11 frames will look like this: <br>
+However, depending on the param used, the values between the frames won't necessarily stay the same until the next new value, but will instead move linearly towards the next value, frame by frame. So in a param that behaves linearly (_e.g_ `strength_schedule`) the actual values of the first 11 frames will look like this: <br>
 `0:(0),1:(1),2:(2),3(3),4:(4),5:(5),6:(6),7:(7),8:(8),9:(9),10:(10)` <br>
-Where in other parameters that behave in a static manner, like `seed_schedule`, the values of the first 11 frames will look like this: <br>
+Where in other parameters that behave in a static manner (_e.g_ `seed_schedule`), the values of the first 11 frames will look like this: <br>
 `0:(0),1:(1),2:(1),3(1),4:(1),5:(5),6:(5),7:(5),8:(5),9:(5),10:(10)`
 
 
