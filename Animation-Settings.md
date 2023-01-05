@@ -1,3 +1,4 @@
+_\* All parameters that end with ```schedule``` can be keyframed - have different values for different frame numbers during the animation._
 ### Animation Modes
 ![AnimationModes](https://user-images.githubusercontent.com/121192995/210114427-dd773009-1fa1-4056-903f-4c1adafd35cc.png)
 
