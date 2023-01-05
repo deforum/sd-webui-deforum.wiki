@@ -1,7 +1,15 @@
-_\* All parameters that end with ```_schedule``` can be keyframed - have different values for different frame numbers during the animation._
+\* **A few words about keyframing.** <br>
+ All parameters that end with `_schedule` can be keyframed - have different values for different frame numbers during the animation. <br>
+The syntax is the same for keyframing all of the various schedule parameters, however their behaviour can be different. First, let's consider the following keyframing values of an imaginary parameter:  ```0:(0), 1:(1), 5:(5), 10:(10)```. <br>
+At frame 0 we set a value of 0, at frame 1 a value of 1, at frame 5 a value of 5 and at frame 10 a value of 10. <br>
+However, depending on the param used, the values between the frames won't necessarily stay the same until the next new value, but will instead move linearly towards the next value, frame by frame. So in a param that behaves linearly, the actual values of the first 11 frames will look like this: <br>
+`0:(0),1:(1),2:(2),3(3),4:(4),5:(5),6:(6),7:(7),8:(8),9:(9),10:(10)` <br>
+Where in other parameters that behave in a static manner, like `seed_schedule`, the values of the first 11 frames will look like this: <br>
+`0:(0),1:(1),2:(1),3(1),4:(1),5:(5),6:(5),7:(5),8:(5),9:(5),10:(10)`
+
+
 ### Animation Modes
 ![AnimationModes](https://user-images.githubusercontent.com/121192995/210114427-dd773009-1fa1-4056-903f-4c1adafd35cc.png)
-
 * **2D:** <br/>This mode will attempt to string the images produced in a sequence of coherent outputs. The number of output images to be created is defined by ```max_frames```.<br/> The motion operators that control 2D mode are as follows: ```border, angle, zoom, translation_x, translation_y, noise_schedule, contrast_schedule, color_coherence, diffusion_cadence, save_depth_maps```.<br />
  Other animation parameters have no effect during 2D mode. ```resume_from_timestring``` is available during 2D mode (more details below).
 * **3D:** <br/> This mode will attempt to string the images produced in a sequence of coherent outputs. The number of output images to be created is defined by ```max_frames```. The motion operators that control 3D mode are as follows: ```border, translation_x, translation_y, rotation_3d_x, rotation_3d_y, rotation_3d_z, noise_schedule, contrast_schedule, color_coherence, diffusion_cadence, 3D depth warping, midas_weight, fov, padding_mode, sampling_mode, save_depth_map```.<br /> Other animation parameters have no effect during 3D mode. ```resume_from_timestring``` is available during 2D mode (more details below).
