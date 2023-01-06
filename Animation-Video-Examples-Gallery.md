@@ -64,7 +64,16 @@ Originl mp4s: [fov=20](https://user-images.githubusercontent.com/121192995/21046
 ### Cadence
 [![Cadence](https://user-images.githubusercontent.com/121192995/210272214-f5352c42-9699-4f1f-bfd1-28f28f9cf995.jpg)](https://www.youtube.com/watch?v=R-LXIufuGmk "Cadence")
 The only parameter that was changed in these videos is ```diffusion_cadence```. <br>
-Settings file to reproduce: [3DCadenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336424/3DCadenceVid1CompSettings.txt)
+Settings file to reproduce: [3DCadenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336424/3DCadenceVid1CompSettings.txt) <br>
+Originl mp4s: 
+[cadence=1](https://user-images.githubusercontent.com/121192995/211065250-daba2339-b3ca-4bef-8f9d-33c20dac9fbf.mp4);
+[cadence=2](https://user-images.githubusercontent.com/121192995/211065273-c09ea62a-8041-4725-a246-992a8ea21225.mp4);
+[cadence=3](https://user-images.githubusercontent.com/121192995/211065298-d5d20a11-b6ed-4f30-b89f-66fdd1d30009.mp4);
+[cadence=4](https://user-images.githubusercontent.com/121192995/211065340-6a208f8c-e564-419b-b7f3-2780bde41b5f.mp4);
+[cadence=5](https://user-images.githubusercontent.com/121192995/211065353-b9a62de6-b99a-4d3f-a893-64ac025f9c5b.mp4);
+[cadence=6](https://user-images.githubusercontent.com/121192995/211065367-907db834-24fe-4bd9-bb58-26d361353e18.mp4);
+[cadence=7](https://user-images.githubusercontent.com/121192995/211065393-fe277278-be69-4c78-a52b-04384cb78478.mp4);
+[cadence=8](https://user-images.githubusercontent.com/121192995/211065418-52e76702-6946-4ba6-9de9-d56dca9587b3.mp4);
 
 ### perspective_flip_theta
 [![perspective_flip_theta](https://user-images.githubusercontent.com/121192995/210272314-534872f9-72e0-4658-998b-09c0d0019029.jpg)](https://www.youtube.com/watch?v=mYrIRYRHe1I "perspective_flip_theta")
