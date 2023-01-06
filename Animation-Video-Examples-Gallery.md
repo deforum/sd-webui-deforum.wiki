@@ -73,7 +73,7 @@ Originl mp4s:
 [cadence=5](https://user-images.githubusercontent.com/121192995/211065353-b9a62de6-b99a-4d3f-a893-64ac025f9c5b.mp4);
 [cadence=6](https://user-images.githubusercontent.com/121192995/211065367-907db834-24fe-4bd9-bb58-26d361353e18.mp4);
 [cadence=7](https://user-images.githubusercontent.com/121192995/211065393-fe277278-be69-4c78-a52b-04384cb78478.mp4);
-[cadence=8](https://user-images.githubusercontent.com/121192995/211065418-52e76702-6946-4ba6-9de9-d56dca9587b3.mp4);
+[cadence=8](https://user-images.githubusercontent.com/121192995/211065418-52e76702-6946-4ba6-9de9-d56dca9587b3.mp4)
 
 ### perspective_flip_theta
 [![perspective_flip_theta](https://user-images.githubusercontent.com/121192995/210272314-534872f9-72e0-4658-998b-09c0d0019029.jpg)](https://www.youtube.com/watch?v=mYrIRYRHe1I "perspective_flip_theta")
@@ -90,7 +90,18 @@ Original mp4s: [perspective_flip_theta Turned Off](https://user-images.githubuse
 ### perspective_flip_gamma
 [![perspective_flip_gamma](https://user-images.githubusercontent.com/121192995/210272405-e94fedd3-0808-4677-91a5-5858c6a754cd.jpg)](https://www.youtube.com/watch?v=DKr-yYa-osY "perspective_flip_gamma")
 The only parameter that was changed in these videos is ```perspective_flip_gamma```. <br>
-Settings file to reproduce: [2DPerspectiveFlipGammaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336406/2DPerspectiveFlipGammaCompSettings.txt)
+Settings file to reproduce: [2DPerspectiveFlipGammaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336406/2DPerspectiveFlipGammaCompSettings.txt) <br>
+Original mp4s:
+
+[Reference/ Turned off](https://user-images.githubusercontent.com/121192995/211065963-0dade200-ea6b-4c86-904b-2fedd77d1bd4.mp4);
+[perspective_flip_gamma=1](https://user-images.githubusercontent.com/121192995/211065985-9f269453-600d-4524-ab59-19b14f3c22c4.mp4);
+[perspective_flip_gamma=2](https://user-images.githubusercontent.com/121192995/211066044-7292afb1-7edc-465d-a2a6-ebbd1a2a36e1.mp4);
+[perspective_flip_gamma=3](https://user-images.githubusercontent.com/121192995/211066102-e0fff769-528a-4dd2-a3a6-cbbf92f20a80.mp4);
+[perspective_flip_gamma=4](https://user-images.githubusercontent.com/121192995/211066128-ad4c3649-f176-4731-b92b-4335c197856e.mp4);
+[perspective_flip_gamma=-1](https://user-images.githubusercontent.com/121192995/211066171-9d626ad0-0ca5-48eb-844a-1efab77ef5c1.mp4);
+[perspective_flip_gamma=-2](https://user-images.githubusercontent.com/121192995/211066184-15155394-0910-4d14-aa23-4b82c8071335.mp4);
+[perspective_flip_gamma=-3](https://user-images.githubusercontent.com/121192995/211066202-019d91e0-b5c2-406d-a8e0-09240f95cff2.mp4);
+[perspective_flip_gamma=-4](https://user-images.githubusercontent.com/121192995/211066216-7f403267-f0be-4799-99e8-1d38fc292233.mp4)
 
 ### perspective_flip_phi
 [![perspective_flip_phi](https://user-images.githubusercontent.com/121192995/210272521-5ffc1c54-354d-4616-8db4-75bb1746c30d.jpg)](https://www.youtube.com/watch?v=KSrlTxFPevg "perspective_flip_phi")
