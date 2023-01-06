@@ -6,7 +6,7 @@ However, depending on the param used, the values between the frames won't necess
 `0:(0),1:(1),2:(2),3(3),4:(4),5:(5),6:(6),7:(7),8:(8),9:(9),10:(10)` <br>
 Where in other parameters that behave in a static manner (_e.g_ `seed_schedule`), the values of the first 11 frames will look like this: <br>
 `0:(0),1:(1),2:(1),3(1),4:(1),5:(5),6:(5),7:(5),8:(5),9:(5),10:(10)` <br>
-_Read about using MATHs in keyframing [here](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Maths-in-Deforum)._
+_Read about using MATHs in Deforum [here](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Maths-in-Deforum)._
 
 
 ### Animation Modes
