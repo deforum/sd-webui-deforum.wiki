@@ -12,7 +12,7 @@ RIFE = Real-Time Intermediate Flow Estimation for Video Frame Interpolation <br>
 [RIFE colab #1](https://colab.research.google.com/github/hzwer/arXiv2020-RIFE/blob/main/Colab_demo.ipynb)
 
 ### FILM-based Colabs
-This specific colab does both FILM interpolation and [GFPGAN](https://github.com/TencentARC/GFPGAN) face-correction and upscaling: <br>
+This specific colab does both [FILM](https://github.com/google-research/frame-interpolation) interpolation and [GFPGAN](https://github.com/TencentARC/GFPGAN) face-correction and upscaling: <br>
 [FILM+GFPGAN colab](https://colab.research.google.com/drive/1I-oiHixAZvYsnyzrFKbgrJR3zotXd94n)
 
 # Upscaling
