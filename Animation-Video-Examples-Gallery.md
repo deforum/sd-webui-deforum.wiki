@@ -106,12 +106,14 @@ Original mp4s:
 ### perspective_flip_phi
 [![perspective_flip_phi](https://user-images.githubusercontent.com/121192995/210272521-5ffc1c54-354d-4616-8db4-75bb1746c30d.jpg)](https://www.youtube.com/watch?v=KSrlTxFPevg "perspective_flip_phi")
 The only parameter that was changed in these videos is ```perspective_flip_phi```. <br>
-Settings file to reproduce: [2DPerspectiveFlipPhiCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336415/2DPerspectiveFlipPhiCompSettings.txt) 
+Settings file to reproduce: [2DPerspectiveFlipPhiCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336415/2DPerspectiveFlipPhiCompSettings.txt) <br>
+Original mp4s: Coming soon. 
 
 ### perlin_persistence
 [![perlin_persistence](https://user-images.githubusercontent.com/121192995/210272614-490fb04d-c6df-4da5-91ef-3167081067bd.jpg)](https://www.youtube.com/watch?v=O69WRHjhpYY "perlin_persistence")
 The only parameter that was changed in these videos is ```perlin_persistence```. <br>
-Settings file to reproduce: [3DPerlinPersistenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336384/3DPerlinPersistenceVid1CompSettings.txt) 
+Settings file to reproduce: [3DPerlinPersistenceVid1CompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336384/3DPerlinPersistenceVid1CompSettings.txt) <br>
+Original mp4s: Coming soon. 
 
 ### Anti Blur 2D Static Zoom amount_schedule
 [![2D anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210350640-f869cf7a-3b7e-40ff-86e2-3c8195063582.jpg)](https://www.youtube.com/watch?v=qg5ZG--hP4Y "2D anti-blur amount_schedule")
@@ -129,7 +131,8 @@ Original mp4s: [amount_schedule=0](https://user-images.githubusercontent.com/121
 ### Anti Blur 2D Zoom-In amount_schedule
 [![2D anti-blur amount_schedule](https://user-images.githubusercontent.com/121192995/210378252-5bdee03f-8b59-46c0-a3b7-f134898801e8.jpg)](https://www.youtube.com/watch?v=_lzIKlfY-88 "2D anti-blur amount_schedule")
 The only parameter that was changed in these videos is ```amount_schedule```. <br>
-Settings file to reproduce: [2DZoomInAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337375/2DZoomInAntiBlurAmountCompSettings.txt) 
+Settings file to reproduce: [2DZoomInAntiBlurAmountCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337375/2DZoomInAntiBlurAmountCompSettings.txt) <br>
+Original mp4s: Coming soon. 
 
 ### Anti Blur 2D Zoom-Out sigma_schedule
 [![2D anti-blur sigma_schedule](https://user-images.githubusercontent.com/121192995/210376869-0909eb03-3e93-41bc-b3b8-4cc93d60df51.jpg)](https://www.youtube.com/watch?v=mjrz85hPvlY "2D anti-blur sigma_schedule")
@@ -148,9 +151,17 @@ Original mp4s:
 ### 'Uniform' noise_schedule 2D Static Zoom
 [![uniform_2d_static_zoom_noise_schedule](https://user-images.githubusercontent.com/121192995/210556307-b94d9a0d-2d1a-4535-a202-2174046c66ec.jpg)](https://www.youtube.com/watch?v=2CBFG3xf1_A "uniform_2d_static_zoom_noise_schedule")
 The only parameter that was changed in these videos is ```noise_schedule```. The old type Uniform noise is used in this comparison. <br>
-Settings file to reproduce: [NoiseSchedduleUniform2DStaticZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10344091/NoiseSchedduleUniform2DStaticZoomCompSettings.txt)
+Settings file to reproduce: [NoiseSchedduleUniform2DStaticZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10344091/NoiseSchedduleUniform2DStaticZoomCompSettings.txt) <br>
+Original mp4s: Coming soon. 
+
+### 2D angle
+[![2d angle](https://user-images.githubusercontent.com/121192995/211161148-366213c8-b60c-43ef-9b40-3ec8dd7d38dc.jpg)](https://www.youtube.com/watch?v=saVN3AkjAwQ "2d angle")
+The only parameter that was changed in these videos is ```angle```. <br>
+Settings file to reproduce: [2DAngleCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10366725/2DAngleCompSettings.txt) <br>
+Original mp4s: Coming soon. 
 
 ### 2D zoom
 [![2d zoom](https://user-images.githubusercontent.com/121192995/210380061-9a675cda-73ff-499d-b1ff-641466d5a510.jpg)](https://www.youtube.com/shorts/C2aLUpADajw "2d zoom")
 The only parameter that was changed in these videos is ```zoom```. <br>
-Settings file to reproduce: [2dZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337447/2dZoomCompSettings.txt)
+Settings file to reproduce: [2dZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337447/2dZoomCompSettings.txt) <br>
+Original mp4s: Coming soon. 
