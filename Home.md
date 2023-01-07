@@ -10,6 +10,7 @@ The following sections are available:
 * [Prompts and Prompt weighting ](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Prompts-and-prompt-weighting)
 * [Deforum Notebook](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Deforum-v0.7-Notebook)
 * [Music syncing ](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Music-Syncing)
+* [Upscaling and Frame-Interpolation](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Upscaling-and-Frame-Interpolation)
 
 
 _5th January 2023_<br/>
