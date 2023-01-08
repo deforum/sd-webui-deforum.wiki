@@ -160,8 +160,14 @@ The only parameter that was changed in these videos is ```angle```. <br>
 Settings file to reproduce: [2DAngleCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10366725/2DAngleCompSettings.txt) <br>
 Original mp4s: Coming soon. 
 
+### 2D translation_x
+[![2d translation_x](https://user-images.githubusercontent.com/121192995/211194153-cec5bcd4-b3f8-4391-b09d-faa0048927a8.jpg)](https://www.youtube.com/watch?v=XUExPFZYsig "2d translation_x")
+The only parameter that was changed in these videos is ```translation_x```. <br>
+Settings file to reproduce: [2DTranslationXCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10368290/2DTranslationXCompSettings.txt) <br>
+Original mp4s: Coming soon. 
+
 ### 2D zoom
-[![2d zoom](https://user-images.githubusercontent.com/121192995/210380061-9a675cda-73ff-499d-b1ff-641466d5a510.jpg)](https://www.youtube.com/shorts/C2aLUpADajw "2d zoom")
+[![2d zoom](https://user-images.githubusercontent.com/121192995/210380061-9a675cda-73ff-499d-b1ff-641466d5a510.jpg)](https://www.youtube.com/shorts/C2aLUpADajw "2d zoom") <br>
 The only parameter that was changed in these videos is ```zoom```. <br>
 Settings file to reproduce: [2dZoomCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10337447/2dZoomCompSettings.txt) <br>
 Original mp4s: Coming soon. 
