@@ -166,6 +166,12 @@ The only parameter that was changed in these videos is ```translation_x```. <br>
 Settings file to reproduce: [2DTranslationXCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10368290/2DTranslationXCompSettings.txt) <br>
 Original mp4s: Coming soon. 
 
+### 2D translation_y
+[![2d translation_y](https://user-images.githubusercontent.com/121192995/211205324-1a361b14-a569-49a6-abae-b81b4d2e37b0.jpg)](https://www.youtube.com/watch?v=WmvZfd5D030 "2d translation_y")
+The only parameter that was changed in these videos is ```translation_y```. <br>
+Settings file to reproduce: [2DTranslationYCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10368786/2DTranslationYCompSettings.txt) <br>
+Original mp4s: Coming soon. 
+
 ### 2D zoom
 [![2d zoom](https://user-images.githubusercontent.com/121192995/210380061-9a675cda-73ff-499d-b1ff-641466d5a510.jpg)](https://www.youtube.com/shorts/C2aLUpADajw "2d zoom") <br>
 The only parameter that was changed in these videos is ```zoom```. <br>
