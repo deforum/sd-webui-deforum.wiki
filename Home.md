@@ -25,5 +25,12 @@ Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-is
 
 **A**: This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked [here](https://github.com/deforum-art/deforum-for-automatic1111-webui/issues/227).
 
+### **Q**: I'm getting a `JSONDecodeError: Expecting ',' delimiter` error
+**A**: You have a missing comma (,) after one of your prompts. Make sure all of the prompts EXCEPT for the last one have a trailing comma after them.<br> Should look like this: <br>
+`{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60","80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
+and NOT like this (note the missing comma after the second prompt):<br>
+`{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60" "80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
+
+
 _19th January 2023_<br/>
 **This wiki is a work in progress, please bare with us while it's being updated :)**
