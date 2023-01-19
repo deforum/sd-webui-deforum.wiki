@@ -15,7 +15,7 @@ The following sections are available:
 * [Upscaling and Frame Interpolation](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Upscaling-and-Frame-Interpolation)
 
 # FAQ and Troubleshooting 
-### **Q**: 3D animation mode is not working. Only 2D works.
+### **Q**: 3D animation mode is not working. Only 2D works
 
 **A**: If you got the `AttributeError: 'NoneType' object has no attribute 'get'`, it means that one of the 3D model files is either missing, or downloaded only partially. The fix is to manually download the models again, and putting both of them in the `/models/Deforum` folder. <br>
 Download **AdaBins_nyu.pt** from [here](https://drive.google.com/drive/folders/1nYyaQXOBjNdUJDsmJpcRpu6oE55aQoLA) <br>
