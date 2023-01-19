@@ -23,7 +23,7 @@ Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-is
 
 ### **Q**: Preview window is stuck/ not being updated during animation generation
 
-**A**: This is a known issue with no known fix as of January 19th 2023. Please wait for a fix :)
+**A**: This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Can be tracked [here](https://github.com/deforum-art/deforum-for-automatic1111-webui/issues/227).
 
 _19th January 2023_<br/>
 **This wiki is a work in progress, please bare with us while it's being updated :)**
