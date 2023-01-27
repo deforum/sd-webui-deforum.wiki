@@ -91,9 +91,7 @@ Original mp4s: [perspective_flip_theta Turned Off](https://user-images.githubuse
 [![perspective_flip_gamma](https://user-images.githubusercontent.com/121192995/210272405-e94fedd3-0808-4677-91a5-5858c6a754cd.jpg)](https://www.youtube.com/watch?v=DKr-yYa-osY "perspective_flip_gamma")
 The only parameter that was changed in these videos is ```perspective_flip_gamma```. <br>
 Settings file to reproduce: [2DPerspectiveFlipGammaCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336406/2DPerspectiveFlipGammaCompSettings.txt) <br>
-Original mp4s:
-
-[Reference/ Turned off](https://user-images.githubusercontent.com/121192995/211065963-0dade200-ea6b-4c86-904b-2fedd77d1bd4.mp4);
+[Original mp4s: [Reference/ Turned off](https://user-images.githubusercontent.com/121192995/211065963-0dade200-ea6b-4c86-904b-2fedd77d1bd4.mp4);
 [perspective_flip_gamma=1](https://user-images.githubusercontent.com/121192995/211065985-9f269453-600d-4524-ab59-19b14f3c22c4.mp4);
 [perspective_flip_gamma=2](https://user-images.githubusercontent.com/121192995/211066044-7292afb1-7edc-465d-a2a6-ebbd1a2a36e1.mp4);
 [perspective_flip_gamma=3](https://user-images.githubusercontent.com/121192995/211066102-e0fff769-528a-4dd2-a3a6-cbbf92f20a80.mp4);
@@ -107,7 +105,15 @@ Original mp4s:
 [![perspective_flip_phi](https://user-images.githubusercontent.com/121192995/210272521-5ffc1c54-354d-4616-8db4-75bb1746c30d.jpg)](https://www.youtube.com/watch?v=KSrlTxFPevg "perspective_flip_phi")
 The only parameter that was changed in these videos is ```perspective_flip_phi```. <br>
 Settings file to reproduce: [2DPerspectiveFlipPhiCompSettings.txt](https://github.com/deforum-art/deforum-for-automatic1111-webui/files/10336415/2DPerspectiveFlipPhiCompSettings.txt) <br>
-Original mp4s: Coming soon. 
+Original mp4s: [Reference/ Turned off](https://user-images.githubusercontent.com/121192995/215137295-44cecefa-aa4f-4f57-ab4f-fb8cf8e40752.mp4);
+[perspective_flip_phi=0.5](https://user-images.githubusercontent.com/121192995/215137926-30a8f6f3-034e-400a-a0c6-31e52b6df420.mp4);
+[perspective_flip_phi=1](https://user-images.githubusercontent.com/121192995/215137979-60525617-ddb5-4f3c-94e6-dcdc5489f41d.mp4);
+[perspective_flip_phi=0.2](https://user-images.githubusercontent.com/121192995/215138045-a746af32-e73d-48d1-94bc-39d6cf201968.mp4;);
+[perspective_flip_phi=3](https://user-images.githubusercontent.com/121192995/215138068-db352ccc-3bbd-4a72-a2fe-276bf0754f08.mp4);
+[perspective_flip_phi=-0.5](https://user-images.githubusercontent.com/121192995/215138118-3dc1a000-cb72-496f-b13f-66cd3072203b.mp4);
+[perspective_flip_phi=-1](https://user-images.githubusercontent.com/121192995/215138163-7eae3cfa-713e-4269-9385-51273d59a542.mp4);
+[perspective_flip_phi=-2](https://user-images.githubusercontent.com/121192995/215138199-24bf7648-91d5-4a05-94ae-2a81d5b67f30.mp4);
+[perspective_flip_phi=-3](https://user-images.githubusercontent.com/121192995/215138249-00815600-b93b-417d-822f-d4a50fbe3ed4.mp4)
 
 ### perlin_persistence
 [![perlin_persistence](https://user-images.githubusercontent.com/121192995/210272614-490fb04d-c6df-4da5-91ef-3167081067bd.jpg)](https://www.youtube.com/watch?v=O69WRHjhpYY "perlin_persistence")
