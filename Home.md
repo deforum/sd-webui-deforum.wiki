@@ -31,6 +31,9 @@ Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-is
 and NOT like this (note the missing comma after the second prompt):<br>
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60" "80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
 
+### **Q**: My output imgs look completely different to each other, like it's doing pure txt2img and not img2img
+**A**: Go to your webui settings --> look for this setting, and make sure it's *not* checked: <br>
+![image](https://user-images.githubusercontent.com/121192995/215546396-e713a80c-b8cf-4e5b-b0e0-eeb02a5e2143.png)
 
 _19th January 2023_<br/>
 **This wiki is a work in progress, please bare with us while it's being updated :)**
