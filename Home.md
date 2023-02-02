@@ -35,5 +35,8 @@ and NOT like this (note the missing comma after the second prompt):<br>
 **A**: Go to your webui settings --> look for this setting, and make sure it's *not* checked: <br>
 ![image](https://user-images.githubusercontent.com/121192995/215546396-e713a80c-b8cf-4e5b-b0e0-eeb02a5e2143.png)
 
+### **Q**: Where is the "Hires. fix"? Is there one? Did you remove it? Why?
+**A**: There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. Keep an eye for upscales integration in the future though, and you can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. 
+
 _30th January 2023_<br/>
 **This wiki is a work in progress, please bare with us while it's being updated :)**
