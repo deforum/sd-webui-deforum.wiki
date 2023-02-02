@@ -38,5 +38,21 @@ and NOT like this (note the missing comma after the second prompt):<br>
 ### **Q**: Where is the "Hires. fix"? Is there one? Did you remove it? Why?
 **A**: There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. Keep an eye for upscales integration in the future though, and you can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. 
 
-_30th January 2023_<br/>
+### **Q**: Deforum crashes with KeyError after I press 'Generate'. It seems it is related to the keyframes you added recently.
+```
+  File "/home/kabachuha/kml/kek/stable-diffusion-webui/extensions/deforum/scripts/deforum_helpers/animation_key_frames.py", line 9, in __init__
+    self.angle_series = get_inbetweens(parse_key_frames(anim_args.angle), anim_args.max_frames)
+  File "/home/kabachuha/kml/kek/stable-diffusion-webui/extensions/deforum/scripts/deforum_helpers/animation_key_frames.py", line 79, in get_inbetweens
+    key_frame_series[0] = key_frame_series[key_frame_series.first_valid_index()]
+  File "/home/kabachuha/.local/lib/python3.8/site-packages/pandas/core/series.py", line 982, in __getitem__
+    return self._get_value(key)
+  File "/home/kabachuha/.local/lib/python3.8/site-packages/pandas/core/series.py", line 1092, in _get_value
+    loc = self.index.get_loc(label)
+  File "/home/kabachuha/.local/lib/python3.8/site-packages/pandas/core/indexes/range.py", line 396, in get_loc
+    raise KeyError(key)
+KeyError: None
+```
+**A**: Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way).
+
+_2nd February2023_<br/>
 **This wiki is a work in progress, please bare with us while it's being updated :)**
