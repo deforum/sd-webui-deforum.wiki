@@ -4,6 +4,7 @@ Welcome to the Official Deforum Stable Diffusion wiki!
 
 The following sections are available: 
 
+* [FAQ & Troubleshooting](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/FAQ-&-Troubleshooting)
 * [Animation Settings](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Settings)
 * [Animation Video Gallery](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Video-Examples-Gallery)
 * [Image and Video Inits](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Image-and-Video-Init(iation))
