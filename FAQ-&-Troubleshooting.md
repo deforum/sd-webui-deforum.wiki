@@ -35,7 +35,7 @@ There was a button that at most, fixed the very first frame of the animation. Th
     raise KeyError(key)
 KeyError: None
 ```
-Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way).
+Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way)
 
 ## My animation gains a too sharpened look, quickly
 Lower Anti-Blur's ```amount_schedule```.
