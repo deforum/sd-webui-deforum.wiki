@@ -2,6 +2,8 @@ This page will include info on upscaling and frame interpolation. Stay tuned.
 
 # Frame Interpolation
 ## Local GPU Interpolation
+### *GOOD NEWS* - NOW YOU CAN RIFE STRAIGHT IN DEFORUM!
+Check out the "Output" tab :)
 ### FlowFrames (windows only) - RIFE, DAIN
 Uses a few interpolation methods, with the most recommended one for general usage being [RIFE](https://github.com/megvii-research/ECCV2022-RIFE). <br>
 Link to download flowframes: [here](https://nmkd.itch.io/flowframes).
