@@ -18,4 +18,4 @@ This specific colab does both [FILM](https://github.com/google-research/frame-in
 [FILM+GFPGAN colab](https://colab.research.google.com/drive/1I-oiHixAZvYsnyzrFKbgrJR3zotXd94n)
 
 # Upscaling
-Coming soon. 
+Check out the Upscaling section in the "Output" tab!
