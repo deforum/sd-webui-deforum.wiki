@@ -6,7 +6,7 @@ Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-is
 
 ## Preview window is stuck/ not being updated during animation generation
 
-~~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
+~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
 
 ## I'm getting a `JSONDecodeError: Expecting ',' delimiter` error
 You have a missing comma (,) after one of your prompts. Make sure all of the prompts EXCEPT for the last one have a trailing comma after them.<br> Should look like this: <br>
