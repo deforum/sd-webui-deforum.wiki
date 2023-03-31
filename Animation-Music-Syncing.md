@@ -5,6 +5,7 @@ However, in order to take an animation to the next level, syncing the background
 ### Music Sync - How?
 Volume based: <br/>
 [Chigozie Keyframe Generator](https://www.chigozie.co.uk/audio-keyframe-generator/)
+[Ableton to Deforum syncing](https://github.com/ryango/ableton-to-deforum)
 
 BPM based: <br/>
 [FrameSync V1](https://www.framesync.xyz/) <br/>
