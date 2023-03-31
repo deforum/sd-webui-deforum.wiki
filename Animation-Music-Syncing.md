@@ -8,7 +8,6 @@ Volume based: <br/>
 [Ableton to Deforum syncing](https://github.com/ryango/ableton-to-deforum)
 
 BPM based: <br/>
-[FrameSync V1](https://www.framesync.xyz/) <br/>
-[FrameSync V2 ALPHA](https://framesync2-alpha.vercel.app)
+[FrameSync](https://www.framesync.xyz/)
 
 
