@@ -1,3 +1,11 @@
+## My output imgs look completely different to each other, like it's doing pure txt2img and not img2img
+Go to your webui settings --> look for this setting, and make sure it's *not* checked: <br>
+![image](https://user-images.githubusercontent.com/121192995/215546396-e713a80c-b8cf-4e5b-b0e0-eeb02a5e2143.png)
+
+## My videos look like a mess when I upload them to social media platforms. What to do?
+
+The social media platforms are compressing the uploaded videos, so if you upload one (at low res), it *will be compressed even further* resulting in the unrecognizable goo. To prevent it, please upscale the videos at least 'x2' in the Output tab before posting anywhere except for Discord.
+
 ## 3D animation mode is not working. Only 2D works
 
 If you got the `AttributeError: 'NoneType' object has no attribute 'get'`, it means that one of the 3D model files is either missing, or downloaded only partially. The fix is to manually download the models again, and putting both of them in the `/models/Deforum` folder. <br>
@@ -13,10 +21,6 @@ You have a missing comma (,) after one of your prompts. Make sure all of the pro
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60","80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
 and NOT like this (note the missing comma after the second prompt):<br>
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60" "80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
-
-## My output imgs look completely different to each other, like it's doing pure txt2img and not img2img
-Go to your webui settings --> look for this setting, and make sure it's *not* checked: <br>
-![image](https://user-images.githubusercontent.com/121192995/215546396-e713a80c-b8cf-4e5b-b0e0-eeb02a5e2143.png)
 
 ## Where is the "Hires. fix"? Is there one? Did you remove it? Why?
 There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. Keep an eye for upscales integration in the future though, and you can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. 
