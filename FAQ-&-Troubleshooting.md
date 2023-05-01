@@ -35,6 +35,8 @@ Most likely, is was caused by setting the 'Seed behaviour' to 'Fixed'. If the se
 
 ## My animation becomes blurry over time and loses details
 
+![Без имени](https://user-images.githubusercontent.com/14872007/235540884-8f0d51b6-092f-4051-9e24-14f8c749dc22.png)
+
 There are two main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`.
 
 These values are a good rule of thumb, but be cautious when mixing them together
