@@ -1,20 +1,17 @@
 ## My output imgs look completely different to each other, like it's doing pure txt2img and not img2img
-Go to your webui settings --> look for this setting, and make sure it's *not* checked: <br>
+
+- Go to your webui settings --> look for this setting, and make sure it's *not* checked: <br>
 ![image](https://user-images.githubusercontent.com/121192995/215546396-e713a80c-b8cf-4e5b-b0e0-eeb02a5e2143.png)
 
 ## My videos look like a mess when I upload them to social media platforms. What to do?
 
-The social media platforms are compressing the uploaded videos, so if you upload one (at low res), it *will be compressed even further* resulting in the unrecognizable goo. To prevent it, please upscale the videos at least 'x2' in the Output tab before posting anywhere except for Discord.
+- The social media platforms are compressing the uploaded videos, so if you upload one (at low res), it *will be compressed even further* resulting in the unrecognizable goo. To prevent it, please upscale the videos at least 'x2' in the Output tab before posting anywhere except for Discord.
 
 ## 3D animation mode is not working. Only 2D works
 
-If you got the `AttributeError: 'NoneType' object has no attribute 'get'`, it means that one of the 3D model files is either missing, or downloaded only partially. The fix is to manually download the models again, and putting both of them in the `/models/Deforum` folder. <br>
-Download **AdaBins_nyu.pt** from [here](https://github.com/hithereai/deforum-for-automatic1111-webui/releases/download/AdaBins/AdaBins_nyu.pt) <br>
-Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-isl/DPT/releases/download/1_0/dpt_large-midas-2f21e586.pt)
-
-## Preview window is stuck/ not being updated during animation generation
-
-~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
+- If you got the `AttributeError: 'NoneType' object has no attribute 'get'`, it means that one of the 3D model files is either missing, or downloaded only partially. The fix is to manually download the models again, and putting both of them in the `/models/Deforum` folder. <br>
+- Download **AdaBins_nyu.pt** from [here](https://github.com/hithereai/deforum-for-automatic1111-webui/releases/download/AdaBins/AdaBins_nyu.pt) <br>
+- Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-isl/DPT/releases/download/1_0/dpt_large-midas-2f21e586.pt)
 
 ## I'm getting a `JSONDecodeError: Expecting ',' delimiter` error
 
@@ -23,10 +20,6 @@ Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-is
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60","80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
 and NOT like this (note the missing comma after the second prompt):<br>
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60" "80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
-
-## Where is the "Hires. fix"? Is there one? Did you remove it? Why?
-
-- There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. You can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. Or better use Deforum's internal upscalers in the Output tab.
 
 ## My image looks too flat, coloring book-like or **deep fried**
 
@@ -40,9 +33,9 @@ Like this:
 
 ![Без имени](https://user-images.githubusercontent.com/14872007/235540884-8f0d51b6-092f-4051-9e24-14f8c749dc22.png)
 
-There are two main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`.
+- There are two main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`.
 
-These values are a good rule of thumb, but be cautious when mixing them together
+- These values are a good rule of thumb, but be cautious when mixing them together
 
 - Strength schedule: `0:(0.25 * cos((72 / 60 * 3.141 * (t + 0) / 30))**13 + 0.7)`
 
@@ -57,7 +50,6 @@ These values are a good rule of thumb, but be cautious when mixing them together
 Like this:
 
 ![bimage](https://user-images.githubusercontent.com/14872007/235541348-038659a8-140f-4b8b-961e-9467446c365d.png)
-
 
 - Lower Anti-Blur's ```amount_schedule``` or ```noise multiplier schedule``` if you have it enabled.
 
@@ -76,6 +68,14 @@ Like this:
 KeyError: None
 ```
 - Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way)
+
+## Preview window is stuck/ not being updated during animation generation
+
+~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
+
+## Where is the "Hires. fix"? Is there one? Did you remove it? Why?
+
+- There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. You can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. Or better use Deforum's internal upscalers in the Output tab.
 
 ## I have 'Permission denied error' when loading .pt files on Windows, like this
 
