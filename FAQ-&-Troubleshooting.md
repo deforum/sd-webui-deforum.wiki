@@ -23,7 +23,25 @@ and NOT like this (note the missing comma after the second prompt):<br>
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60" "80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
 
 ## Where is the "Hires. fix"? Is there one? Did you remove it? Why?
-There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. Keep an eye for upscales integration in the future though, and you can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. 
+There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. You can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. Or better use Deforum's internal upscalers in the Output tab.
+
+## My animation becomes blurry over time and loses details
+
+There are two main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`.
+
+These values are a good rule of thumb, but be cautious when mixing them together
+
+- Strength schedule: `0:(0.25 * cos((72 / 60 * 3.141 * (t + 0) / 30))**13 + 0.7)`
+
+![Screenshot 2023-05-01 at 18-59-42 framesync xyz](https://user-images.githubusercontent.com/14872007/235483220-2382e7f9-7b79-40d4-a9c9-4f5960b4f2fe.png)
+
+- Noise multiplier: `0: (1.07-(abs(sin(2*3.14*t/5+0))*0.02))`
+
+![bJKNQBm](https://user-images.githubusercontent.com/14872007/235483284-1bef0a7e-e109-4ee4-adc9-bc65fa250397.jpeg)
+
+## My animation gains a too sharpened look, quickly
+
+Lower Anti-Blur's ```amount_schedule``` or ```noise multiplier schedule``` if you have it enabled.
 
 ## Deforum crashes with KeyError after I press 'Generate'. It seems it is related to the keyframes you added recently.
 ```
@@ -40,9 +58,6 @@ There was a button that at most, fixed the very first frame of the animation. Th
 KeyError: None
 ```
 Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way)
-
-## My animation gains a too sharpened look, quickly
-Lower Anti-Blur's ```amount_schedule```.
 
 ## I have 'Permission denied error' when loading .pt files on Windows, like this
 
