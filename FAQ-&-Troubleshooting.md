@@ -86,13 +86,3 @@ PermissionError: [Errno 13] Permission denied
 ```
 
 - Go to your models folder, it's usually located at '\stable-diffusion-webui\models\Stable-diffusion', select the problematic file and right click it, open Properties. You'll probably see in the bottom something like this `Warning: This file has been received from an another computer and was locked to protect the computer - [] Unlock`. Click 'Unlock'. The message will disappear and the weights should load fine after that. You may need to restart the webui to clear the cache.
-
-## `cannot import name 'X' from 'scripts'`
-
-```
-  File "/home/kabachuha/kml/stable-diffusion-webui/extensions/sd-webui-controlnet/scripts/xyz_grid_support.py", line 2, in <module>
-    from scripts import controlnet
-ImportError: cannot import name 'controlnet' from 'scripts' (/home/kabachuha/.local/lib/python3.8/site-packages/scripts/__init__.py)
-```
-
-- Ensure, that you don't have a python package named `scripts` 🙃
