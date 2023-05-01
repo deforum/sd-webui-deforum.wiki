@@ -25,6 +25,14 @@ and NOT like this (note the missing comma after the second prompt):<br>
 ## Where is the "Hires. fix"? Is there one? Did you remove it? Why?
 There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. You can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. Or better use Deforum's internal upscalers in the Output tab.
 
+## My image looks too flat, coloring book-like or **deep fried**
+
+Like this:
+
+![Screenshot 2023-05-02 at 01-10-06 Discord - A New Way to Chat with Friends   Communities](https://user-images.githubusercontent.com/14872007/235540307-d4916467-47c5-4c13-b448-b44ff8f2d6e3.png)
+
+Most likely, is was caused by setting the 'Seed behaviour' to 'Fixed'. If the seed is the same, denoising doesn't happen and the image gets covered with noise over time. Please, don't use this option unless you know what you're doing. For beginners, it's better to use any other seed behavior, the simplest is 'Iter'.
+
 ## My animation becomes blurry over time and loses details
 
 There are two main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`.
