@@ -17,13 +17,16 @@ Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-is
 ~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
 
 ## I'm getting a `JSONDecodeError: Expecting ',' delimiter` error
-You have a missing comma (,) after one of your prompts. Make sure all of the prompts EXCEPT for the last one have a trailing comma after them.<br> Should look like this: <br>
+
+- You have a missing comma (,) after one of your prompts. Make sure all of the prompts EXCEPT for the last one have a trailing comma after them.
+- Should look like this: <br>
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60","80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
 and NOT like this (note the missing comma after the second prompt):<br>
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60" "80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
 
 ## Where is the "Hires. fix"? Is there one? Did you remove it? Why?
-There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. You can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. Or better use Deforum's internal upscalers in the Output tab.
+
+- There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. You can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. Or better use Deforum's internal upscalers in the Output tab.
 
 ## My image looks too flat, coloring book-like or **deep fried**
 
@@ -31,7 +34,7 @@ Like this:
 
 ![Screenshot 2023-05-02 at 01-10-06 Discord - A New Way to Chat with Friends   Communities](https://user-images.githubusercontent.com/14872007/235540307-d4916467-47c5-4c13-b448-b44ff8f2d6e3.png)
 
-Most likely, is was caused by setting the 'Seed behaviour' to 'Fixed'. If the seed is the same, denoising doesn't happen and the image gets covered with noise over time. Please, don't use this option unless you know what you're doing. For beginners, it's better to use any other seed behavior, the simplest is 'Iter'.
+- Most likely, is was caused by setting the 'Seed behaviour' to 'Fixed'. If the seed is the same, denoising doesn't happen and the image gets covered with noise over time. Please, don't use this option unless you know what you're doing. For beginners, it's better to use any other seed behavior, the simplest is 'Iter'.
 
 ## My animation becomes blurry over time and loses details
 
@@ -49,9 +52,14 @@ These values are a good rule of thumb, but be cautious when mixing them together
 
 ![bJKNQBm](https://user-images.githubusercontent.com/14872007/235483284-1bef0a7e-e109-4ee4-adc9-bc65fa250397.jpeg)
 
-## My animation gains a too sharpened look, quickly
+## My animation gains a too sharpened look, quickly. Something like a grid or a net appears
 
-Lower Anti-Blur's ```amount_schedule``` or ```noise multiplier schedule``` if you have it enabled.
+Like this:
+
+![bimage](https://user-images.githubusercontent.com/14872007/235541348-038659a8-140f-4b8b-961e-9467446c365d.png)
+
+
+- Lower Anti-Blur's ```amount_schedule``` or ```noise multiplier schedule``` if you have it enabled.
 
 ## Deforum crashes with KeyError after I press 'Generate'. It seems it is related to the keyframes you added recently.
 ```
@@ -67,7 +75,7 @@ Lower Anti-Blur's ```amount_schedule``` or ```noise multiplier schedule``` if yo
     raise KeyError(key)
 KeyError: None
 ```
-Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way)
+- Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way)
 
 ## I have 'Permission denied error' when loading .pt files on Windows, like this
 
@@ -76,7 +84,8 @@ File "C:\Users\kabachuha\stable-diffusion-webui\venv\lib\site-packages\torch\ser
     storage = zip_file.get_storage_from_record(name, numel, torch._UntypedStorage).storage()._untyped()
 PermissionError: [Errno 13] Permission denied
 ```
-Go to your models folder, it's usually located at '\stable-diffusion-webui\models\Stable-diffusion', select the problematic file and right click it, open Properties. You'll probably see in the bottom something like this `Warning: This file has been received from an another computer and was locked to protect the computer - [] Unlock`. Click 'Unlock'. The message will disappear and the weights should load fine after that. You may need to restart the webui to clear the cache.
+
+- Go to your models folder, it's usually located at '\stable-diffusion-webui\models\Stable-diffusion', select the problematic file and right click it, open Properties. You'll probably see in the bottom something like this `Warning: This file has been received from an another computer and was locked to protect the computer - [] Unlock`. Click 'Unlock'. The message will disappear and the weights should load fine after that. You may need to restart the webui to clear the cache.
 
 ## `cannot import name 'X' from 'scripts'`
 
@@ -86,4 +95,4 @@ Go to your models folder, it's usually located at '\stable-diffusion-webui\model
 ImportError: cannot import name 'controlnet' from 'scripts' (/home/kabachuha/.local/lib/python3.8/site-packages/scripts/__init__.py)
 ```
 
-Ensure, that you don't have a python package named `scripts` 🙃
+- Ensure, that you don't have a python package named `scripts` 🙃
