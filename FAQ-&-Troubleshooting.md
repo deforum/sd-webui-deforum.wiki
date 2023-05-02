@@ -17,10 +17,6 @@ While we try our best to keep up with the latest CN updates, Deforum **is not** 
 - Download **AdaBins_nyu.pt** from [here](https://github.com/hithereai/deforum-for-automatic1111-webui/releases/download/AdaBins/AdaBins_nyu.pt) <br>
 - Download **dpt_large-midas-2f21e586.pt** from [here](https://github.com/intel-isl/DPT/releases/download/1_0/dpt_large-midas-2f21e586.pt)
 
-## Is Deforum supported on MacOS and MPS devices?
-
-No, sorry.
-
 ## I'm getting a `JSONDecodeError: Expecting ',' delimiter` error
 
 - You have a missing comma (,) after one of your prompts. Make sure all of the prompts EXCEPT for the last one have a trailing comma after them.
@@ -36,6 +32,10 @@ Like this:
 ![output_400](https://user-images.githubusercontent.com/14872007/235722159-860ed3da-f312-46c2-9113-5470b1b94246.gif)
 
 - Most likely, is was caused by setting the 'Seed behaviour' to 'Fixed'. If the seed is the same, denoising doesn't happen and the image gets covered with noise over time. Please, don't use this option unless you know what you're doing. For beginners, it's better to use any other seed behavior, the simplest is 'Iter'.
+
+## Is Deforum supported on MacOS and MPS devices?
+
+No, sorry.
 
 ## My animation becomes blurry over time and loses details
 
