@@ -47,6 +47,10 @@ Or:
 
 ![Screenshot 2023-05-01 at 18-59-42 framesync xyz](https://user-images.githubusercontent.com/14872007/235483220-2382e7f9-7b79-40d4-a9c9-4f5960b4f2fe.png)
 
+Example of strength drop
+
+![output_400](https://user-images.githubusercontent.com/14872007/235725812-cf4aaa58-6034-41bc-bc1d-7d1aa21c5f1b.gif)
+
 - Noise multiplier: `0: (1.07-(abs(sin(2*3.14*t/5+0))*0.02))`
 
 ![bJKNQBm](https://user-images.githubusercontent.com/14872007/235483284-1bef0a7e-e109-4ee4-adc9-bc65fa250397.jpeg)
