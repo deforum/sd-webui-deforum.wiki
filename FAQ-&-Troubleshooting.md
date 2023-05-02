@@ -25,7 +25,7 @@ and NOT like this (note the missing comma after the second prompt):<br>
 
 Like this:
 
-![Screenshot 2023-05-02 at 01-10-06 Discord - A New Way to Chat with Friends   Communities](https://user-images.githubusercontent.com/14872007/235540307-d4916467-47c5-4c13-b448-b44ff8f2d6e3.png)
+![output_400](https://user-images.githubusercontent.com/14872007/235722159-860ed3da-f312-46c2-9113-5470b1b94246.gif)
 
 - Most likely, is was caused by setting the 'Seed behaviour' to 'Fixed'. If the seed is the same, denoising doesn't happen and the image gets covered with noise over time. Please, don't use this option unless you know what you're doing. For beginners, it's better to use any other seed behavior, the simplest is 'Iter'.
 
