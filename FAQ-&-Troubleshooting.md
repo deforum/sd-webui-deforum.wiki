@@ -31,6 +31,12 @@ Like this:
 
 ## My animation becomes blurry over time and loses details
 
+Like this:
+
+![output_400](https://user-images.githubusercontent.com/14872007/235723484-36d185df-c215-4fbe-a715-3e3d68e490f2.gif)
+
+Or:
+
 ![Без имени](https://user-images.githubusercontent.com/14872007/235540884-8f0d51b6-092f-4051-9e24-14f8c749dc22.png)
 
 - There are two main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`.
