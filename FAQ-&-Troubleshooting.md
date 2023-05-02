@@ -90,6 +90,15 @@ Frames used:
 
 There are two main interpolation engines: RIFE and FILM. FILM is slower and demands more resources, but it's worth it.
 
+Insert the pics or a video into the output tab, select the needed settings and interpolate the pics of your choice, even not AI-generated!
+
+![output_400](https://user-images.githubusercontent.com/14872007/235720554-878a72c1-c66a-424e-a533-f63b385b8a2a.gif)
+
+Frames used:
+
+![image](https://user-images.githubusercontent.com/14872007/235721036-fdf970a3-5a61-41b4-9bd9-7bcafd9cb298.png)
+
+
 Naturally, interpolate your video before upscaling or else it will take a **ton** of time.
 
 ## Preview window is stuck/ not being updated during animation generation
