@@ -75,7 +75,7 @@ KeyError: None
 ```
 - Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way)
 
-## How to create a transition between **any** existing images
+## How to create a transition between **any** pre-existing images
 
 There are two main ways to do so:
 
