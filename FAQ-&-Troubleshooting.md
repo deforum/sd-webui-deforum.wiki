@@ -121,6 +121,12 @@ Frames used:
 
 Naturally, interpolate your video before upscaling or else it will take a **ton** of time.
 
+## Can I generate the videos directly on the Discord server?
+
+As of now, there are **NO** official Deforum-generation Discord bots. That being said, sorry, but you'll have to generate the images on your own PC or in a cloud.
+
+Unless you donate us enough money to host one, *wink-wink*
+
 ## Preview window is stuck/ not being updated during animation generation
 
 ~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
