@@ -7,6 +7,10 @@
 
 - The social media platforms are compressing the uploaded videos, so if you upload one (at low res), it *will be compressed even further* resulting in the unrecognizable goo. To prevent it, please upscale the videos at least 'x2' in the Output tab before posting anywhere except for Discord.
 
+## ControlNet is not working!
+
+While we try our best to keep up with the latest CN updates, Deforum **is not** responsible for the ControlNet extension. Please, report the bugs here instead https://github.com/Mikubill/sd-webui-controlnet/Issues !
+
 ## 3D animation mode is not working. Only 2D works
 
 - If you got the `AttributeError: 'NoneType' object has no attribute 'get'`, it means that one of the 3D model files is either missing, or downloaded only partially. The fix is to manually download the models again, and putting both of them in the `/models/Deforum` folder. <br>
