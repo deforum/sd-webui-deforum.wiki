@@ -69,6 +69,29 @@ KeyError: None
 ```
 - Go to webui's core folder and remove ui-config.json. This action will clear the cache and it often solves this issue (especially if no one else seems to have it, as each other's cache forms in a different way)
 
+## How to create a transition between **any** existing images
+
+There are two main ways to do so:
+
+- Use the 'Guided images' mode in the extension.
+- Interpolate the pics using a frame interpolation engine in the 'Output' tab. 
+
+### Guided images
+
+The 'Guided images' mode slowly blends in the target images into the usual Deforum animation process using a complicated math formula, before the diffusion starts to remake the images. This way the images 'guide' the AI to morph the frames being made towards the intended shapes.
+
+![anim](https://user-images.githubusercontent.com/14872007/235717547-1fc837a2-773d-4a5d-a5a8-91bcc653832d.gif)
+
+Frames used:
+
+![image](https://user-images.githubusercontent.com/14872007/235717937-461fc6b5-75f6-4fb1-9d33-13d0a797375d.png)
+
+### Frame interpolation
+
+There are two main interpolation engines: RIFE and FILM. FILM is slower and demands more resources, but it's worth it.
+
+Naturally, interpolate your video before upscaling or else it will take a **ton** of time.
+
 ## Preview window is stuck/ not being updated during animation generation
 
 ~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
