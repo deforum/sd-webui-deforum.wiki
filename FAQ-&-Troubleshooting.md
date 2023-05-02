@@ -129,7 +129,11 @@ Naturally, interpolate your video before upscaling or else it will take a **ton*
 
 As of now, there are **NO** official Deforum-generation Discord bots. That being said, sorry, but you'll have to generate the images on your own PC or in a cloud.
 
-... Unless you donate us enough money to host one, *wink-wink*
+~~... Unless you donate us enough money to host one, *wink-wink*~~
+
+## I want to donate. Where should I send the money?
+
+Despite the most visible Parteon page having the name of Deforum, it's actually belongs only to one of the devs, huemin. As of now we have no even way of financing distribution, so better contact a dev of your choice directly.
 
 ## Preview window is stuck/ not being updated during animation generation
 
