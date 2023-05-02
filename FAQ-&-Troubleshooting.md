@@ -57,6 +57,8 @@ Example of strength drop:
 
 Example of increased noise multiplier:
 
+![output_400](https://user-images.githubusercontent.com/14872007/235731014-f991d967-8e98-4194-a6e1-3dcd79595e63.gif)
+
 ![output_400](https://user-images.githubusercontent.com/14872007/235728642-a844d239-6116-4421-90e6-71c51d9245bd.gif)
 
 ## My animation gains a too sharpened look, quickly. Something like a grid or a net appears
