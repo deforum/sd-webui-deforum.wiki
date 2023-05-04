@@ -9,7 +9,7 @@
 
 ## ControlNet is not working!
 
-While we try our best to keep up with the latest CN updates, Deforum **is not** responsible for the ControlNet extension. Please, report the bugs here instead https://github.com/Mikubill/sd-webui-controlnet/Issues !
+While we try our best to keep up with the latest CN updates, Deforum **is not** responsible for the ControlNet extension. Please, report the bugs here instead https://github.com/Mikubill/sd-webui-controlnet/issues !
 
 ## 3D animation mode is not working. Only 2D works
 
