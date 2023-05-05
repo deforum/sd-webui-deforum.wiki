@@ -141,7 +141,11 @@ Despite the most visible Parteon page having the name of Deforum, it's actually 
 
 ## Where is the "Hires. fix"? Is there one? Did you remove it? Why?
 
-- There was a button that at most, fixed the very first frame of the animation. The way highres fix works is not really suitable for keeping coherency in animation, sadly. You can always batch-upscale after your deforum run in webui's 'extra' --> 'batch' tab. Or better use Deforum's internal upscalers in the Output tab.
+- There was a button, but it turned out what it applied only to the first frame of the animation, thus it used to create only an illusion of usefulness. We decided to remove it not to confuse the users and to free the UI space.
+
+## How do I protect my animations from duplicating the content then, such as making multiple heads or even splitting the horizon?
+
+Please, render it on lesser resolution. (the greater dim should be not much more than 512 for SD 1.X. 728 for 2.X) You can always upscale your videos using Deforum's internal upscalers in the Output tab.
 
 ## I have 'Permission denied error' when loading .pt files on Windows, like this
 
