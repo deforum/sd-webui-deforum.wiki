@@ -8,6 +8,5 @@ The following sections are available:
 * [Animation Settings](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Settings)
 * [Animation Video Gallery](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Video-Examples-Gallery)
 * [MATHs in Deforum](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Maths-in-Deforum)
-* [Parseq](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Parseq)
 * [Music syncing ](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Music-Syncing)
 * [Upscaling and Frame Interpolation](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Upscaling-and-Frame-Interpolation)
