@@ -47,7 +47,13 @@ Or:
 
 ![Без имени](https://user-images.githubusercontent.com/14872007/235540884-8f0d51b6-092f-4051-9e24-14f8c749dc22.png)
 
-- There are two main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`.
+- There are ~~two~~ main ways of fixing it: either lowering the `strength schedule` or heightening the `noise multiplier schedule`... or using ControlNet.
+
+The most luxurious and the most efficient is ControlNet in Loopback-mode. This way it feed the each frame as a ControlNet base for the next frame, preserving the details in a subtle way.
+
+![output_400](https://user-images.githubusercontent.com/14872007/236793309-4c791235-ca1c-40c4-b8d4-afb48e6eac5a.gif)
+
+As for the other two ways
 
 - These values are a good rule of thumb, but be cautious when mixing them together
 
