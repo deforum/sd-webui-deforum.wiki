@@ -152,13 +152,3 @@ Despite the most visible Parteon page having the name of Deforum, it's actually 
 ## How do I protect my animations from duplicating the content then, such as making multiple heads or even splitting the horizon?
 
 Please, render it on lesser resolution. (the greater dim should be not much more than 512 for SD 1.X. 728 for 2.X) You can always upscale your videos using Deforum's internal upscalers in the Output tab.
-
-## I have 'Permission denied error' when loading .pt files on Windows, like this
-
-```
-File "C:\Users\kabachuha\stable-diffusion-webui\venv\lib\site-packages\torch\serialization.py", line 997, in load_tensor
-    storage = zip_file.get_storage_from_record(name, numel, torch._UntypedStorage).storage()._untyped()
-PermissionError: [Errno 13] Permission denied
-```
-
-- Go to your models folder, it's usually located at '\stable-diffusion-webui\models\Stable-diffusion', select the problematic file and right click it, open Properties. You'll probably see in the bottom something like this `Warning: This file has been received from an another computer and was locked to protect the computer - [] Unlock`. Click 'Unlock'. The message will disappear and the weights should load fine after that. You may need to restart the webui to clear the cache.
