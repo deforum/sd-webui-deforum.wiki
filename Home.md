@@ -10,7 +10,5 @@ The following sections are available:
 * [Image and Video Inits](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Image-and-Video-Init(iation))
 * [MATHs in Deforum](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Maths-in-Deforum)
 * [Parseq](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Parseq)
-* [Prompts and Prompt weighting ](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Prompts-and-prompt-weighting)
-* [Deforum Notebook](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Deforum-v0.7-Notebook)
 * [Music syncing ](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Animation-Music-Syncing)
 * [Upscaling and Frame Interpolation](https://github.com/deforum-art/deforum-for-automatic1111-webui/wiki/Upscaling-and-Frame-Interpolation)
