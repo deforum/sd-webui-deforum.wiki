@@ -1,4 +1,4 @@
-✨ Welcome to the Official 😍 Deforum 🎬 Stable Diffusion 🤖 wiki! 🤯
+✨ Welcome to the Official 😍 Deforum 🎬 Stable Diffusion 🤖 wiki! 📖
 
 🫠 **NEED TECHNICAL HELP?** 🛠️ 🧑‍🔧 Please hop straight to the [FAQ](https://github.com/deforum-art/sd-webui-deforum/wiki/FAQ-&-Troubleshooting) 😱 section. 
 
