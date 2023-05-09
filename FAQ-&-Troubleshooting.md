@@ -57,13 +57,17 @@ As for the other two ways
 
 - These values are a good rule of thumb, but be cautious when mixing them together
 
-- Strength schedule: `0:(0.25 * cos((72 / 60 * 3.141 * (t + 0) / 30))**13 + 0.7)`
+- Strength schedule for arbitrary number of frames can look like this: `0:(0.25 * cos((72 / 60 * 3.141 * (t + 0) / 30))**13 + 0.7)`
 
 ![Screenshot 2023-05-01 at 18-59-42 framesync xyz](https://user-images.githubusercontent.com/14872007/235483220-2382e7f9-7b79-40d4-a9c9-4f5960b4f2fe.png)
 
-Example of strength drop:
+Example of strength drop (set up manually by mechakull on Discord):
+
+`0: (0.55), 20: (0.6), 30: (0.6), 41: (0.3), 60: (0.6), 70: (0.6), 81: (0.3), 100: (0.6), 110: (0.6), 121: (0.3), 140: (0.6), 150: (0.6), 161: (0.35), 180: (0.6), 200: (0.6),  201: (0.3), 220: (0.6), 230: (0.6), 241: (0.3), 260: (0.6), 270: (0.6), 281: (0.35), 300: (0.6), 310: (0.6), 321: (0.35), 340: (0.6), 350: (0.6), 361: (0.3), 380: (0.6), 401:(0.3), 420: (0.6), 430: (0.6), 441: (0.35), 460: (0.6, 470: (0.6), 481: (0.3), 500: (0.6), 510: (0.6), 521: (0.3), 540: (0.6), 550: (0.6), 561: (0.3), 580: (0.6), 600:(0.3)`
 
 ![output_400](https://user-images.githubusercontent.com/14872007/235725812-cf4aaa58-6034-41bc-bc1d-7d1aa21c5f1b.gif)
+
+![Screenshot 2023-05-09 at 09-27-28 Keyframe string generator](https://user-images.githubusercontent.com/14872007/237055969-d394f8d7-9d1f-441f-8407-72e9e9e764f5.png)
 
 - Noise multiplier: `0: (1.07-(abs(sin(2*3.14*t/5+0))*0.02))`
 
