@@ -25,6 +25,27 @@ While we try our best to keep up with the latest CN updates, Deforum **is not** 
 and NOT like this (note the missing comma after the second prompt):<br>
 `{"0": "Cool prompt at frame 0","60": "Cool prompt at frame 60" "80": "Cool prompt at frame 80","100": "Cool prompt at frame 100"}` <br>
 
+## I reported an issue and it has been discarded by a bot 😔
+
+Most likely, it happened because it didn't contain the **full crash report**. Good bugreports bot only have the error message and the traceback, but also all the info about your environment and all the other extensions, extra networks, etc. you're using. If the devs won't know all the information, it may lead them to chasing a ghost and simply frustrate everybody. Remember, «the software is provided "as is", without warranty of any kind» and the devs are all volunteers. So if you want to have your problem fixed, please at least provide it an unambiguous description.
+
+TL;DR: your log should start like this
+
+```
+PS C:\Users\kabachuha\stable-diffusion-webui> .\webui-user.bat
+venv "C:\Users\kabachuha\stable-diffusion-webui\venv\Scripts\Python.exe"
+Python 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+Version: v1.3.1
+Commit hash: b6af0a3809ea869fb180633f9affcae4b199ffcf
+Installing requirements
+
+Launching Web UI with arguments: --medvram --no-half-vae
+
+...
+...
+...
+```
+
 ## My image looks too flat, coloring book-like or **deep fried**
 
 Like this:
