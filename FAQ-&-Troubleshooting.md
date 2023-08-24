@@ -162,10 +162,6 @@ As of now, there are **NO** official Deforum-generation Discord bots. That being
 
 ~~... Unless you donate us enough money to host one, *wink-wink*~~
 
-## I want to donate. Where should I send the money?
-
-Despite the most visible Parteon page having the name of Deforum, it's actually belongs only to one of the devs, huemin. As of now we have no even way of funds distribution, so better contact a dev of your choice directly.
-
 ## Preview window is stuck/ not being updated during animation generation
 
 ~~This is a known issue with no known fix as of January 19th 2023. Please wait for a fix. Issue can be tracked~~ Fixed with an update of the core auto. If you have the issue, upgrade your webui.
